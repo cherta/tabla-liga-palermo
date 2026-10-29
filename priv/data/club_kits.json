@@ -1,0 +1,17 @@
+[
+  {"team": "CARABELAS", "style": "solid", "colors": ["#c8102e", "#111111", "#d4a017"], "confidence": "medium", "source": "Club crest on Instagram @clubcarabelas"},
+  {"team": "ENRIQUE LOPEZ", "style": "sash", "colors": ["#d62828", "#1d3fa0", "#ffffff"], "confidence": "medium", "source": "Club crest on Instagram @enriquelopezbf"},
+  {"team": "LA PICADA", "style": "sleeves", "colors": ["#c8102e", "#ffffff"], "confidence": "low", "source": "Instagram @lapicadafc, an adult team; not confirmed as the same club"},
+  {"team": "MAESO", "style": "stripes", "colors": ["#c8102e", "#111111"], "confidence": "medium", "source": "Club crest on Instagram @maesofc"},
+  {"team": "MIRADOR", "style": "chevron", "colors": ["#ffffff", "#d7263d"], "confidence": "high", "source": "Shirt photo on facebook.com/miradorbabyfutbol"},
+  {"team": "POCO SITIO", "style": "solid", "colors": ["#1f3fa8", "#ffffff"], "confidence": "medium", "source": "Club crest on the 'Poco Sitio Baby Fútbol' Facebook page"},
+  {"team": "UNION VECINAL", "style": "sleeves", "colors": ["#6cb4ee", "#ffffff", "#f5b800"], "confidence": "high", "source": "es.wikipedia.org/wiki/Club_Social_y_Deportivo_Unión_Vecinal"},
+  {"team": "URUNDAY", "style": "solid", "colors": ["#1e8a3c", "#1b2a5c"], "confidence": "medium", "source": "Wikipedia (Urunday Universitario) kit images"},
+  {"team": "AEBU", "style": "solid", "colors": ["#0b4aa8", "#f2c200"], "confidence": "medium", "source": "Club crest on facebook.com/AEBUBF"},
+  {"team": "DEP.ORIENTAL", "style": "sleeves", "colors": ["#1f3fb5", "#ffffff"], "confidence": "medium", "source": "Club crest on Instagram @deportivooriental"},
+  {"team": "EXPLORADORES", "style": "sash", "colors": ["#c8102e", "#1d3f8f", "#ffffff"], "confidence": "medium", "source": "Club crest on Instagram @exploradoresartigas"},
+  {"team": "INTERMEZZO", "style": "sleeves", "colors": ["#f2c200", "#1e7a34"], "confidence": "high", "source": "Shirt photo on intermezzopocitos.blogspot.com"},
+  {"team": "R.DEL REDUCTO", "style": "stripes", "colors": ["#1f3a8a", "#c8102e"], "confidence": "low", "source": "Blurry striped shirts on Instagram @rincondelreducto"},
+  {"team": "STOCKOLMO", "style": "sleeves", "colors": ["#14264f", "#5aa9e6"], "confidence": "medium", "source": "Kit photo on the club's baby fútbol Facebook page"},
+  {"team": "URUGUAY BUCEO", "style": "hoops", "colors": ["#5aa9e6", "#d71920", "#111111"], "confidence": "low", "source": "Crest banner on Instagram @uruguaybuceobf; may not be the kit"}
+]

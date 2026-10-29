@@ -11,32 +11,37 @@
       Posiciones, resultados y partidos que faltan, por serie y por categoría.
     </p>
 
-    <nav id="division-picker" class="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Elegir serie">
+    <nav id="division-picker" class="mt-8 grid gap-4 sm:grid-cols-2" aria-label="Elegir serie">
       <.link
         :for={division <- @divisions}
         id={"pick-#{division.slug}"}
         navigate={~p"/#{division.slug}"}
         class={[
           division.slug,
-          "group relative isolate flex min-h-60 flex-col overflow-hidden rounded-[1.6rem] bg-(--field) p-5 text-(--on-field) transition-transform duration-200 active:scale-[0.985] motion-safe:hover:-translate-y-0.5"
+          "dots group relative flex min-h-56 flex-col overflow-hidden rounded-[1.4rem] bg-(--field) p-5 text-(--on-field) shadow-[0_4px_0_var(--color-ink)] ring-2 ring-ink transition-transform duration-150 active:translate-y-1 active:shadow-none motion-safe:hover:-translate-y-0.5"
         ]}
       >
-        <span
-          class="pointer-events-none absolute -right-4 -bottom-16 -z-10 text-[15rem] leading-none font-black text-(--glyph) transition-transform duration-300 select-none stretch-wide motion-safe:group-hover:-translate-y-1"
-          aria-hidden="true"
-        >
-          {String.last(division.name)}
+        <span class="text-[2.4rem] leading-none font-black text-(--field-title) stretch-wide">
+          {division.name}
         </span>
-        <span class="text-[1.9rem] leading-none font-black stretch-wide">{division.name}</span>
-        <span class="mt-auto max-w-[15rem] text-[1.02rem] leading-snug">
-          <%= if division.leader do %>
-            <strong class="text-[1.3rem] font-bold stretch-narrow">{division.leader.team}</strong>
-            va primero en el {PalermoWeb.LeagueComponents.competition_name(division.competition)} con {division.leader.points} puntos.
-          <% else %>
-            Todavía no trajimos las tablas.
-          <% end %>
+        <span class="mt-auto flex items-end gap-3">
+          <PalermoWeb.LeagueComponents.shirt
+            :if={division.leader}
+            kit={division.leader_kit}
+            class="size-14 motion-safe:transition-transform motion-safe:group-hover:-rotate-6"
+          />
+          <span class="text-[1.02rem] leading-snug">
+            <%= if division.leader do %>
+              <strong class="block text-[1.3rem] leading-tight font-extrabold stretch-narrow">
+                {division.leader.team}
+              </strong>
+              va primero en el {PalermoWeb.LeagueComponents.competition_name(division.competition)} con {division.leader.points} puntos.
+            <% else %>
+              Todavía no trajimos las tablas.
+            <% end %>
+          </span>
         </span>
-        <span :if={division.checked_at} class="mt-2 text-[0.88rem] opacity-75">
+        <span :if={division.checked_at} class="mt-3 text-[0.88rem] opacity-80">
           Actualizado {PalermoWeb.Format.updated(division.checked_at)}
         </span>
       </.link>

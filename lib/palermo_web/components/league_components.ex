@@ -1,26 +1,43 @@
 defmodule PalermoWeb.LeagueComponents do
   @moduledoc """
-  Building blocks of the division pages: the division band, the standings
-  list, the bottom dock that picks a table, and the team sheet.
+  Building blocks of the division pages, styled as a sticker album: the
+  division band, the standings, the bottom dock that picks a table, club
+  shirts drawn from their kits, and the team sheet with the club's sticker.
   """
 
   use PalermoWeb, :html
 
-  alias PalermoWeb.Format
+  alias PalermoWeb.{Format, Kit}
 
   @competitions [apertura: "Apertura", clausura: "Clausura", anual: "Anual"]
 
   # The browser chrome follows each division's band colour.
-  @theme_colors %{"serie-a" => "#0f2a4d", "serie-b" => "#7db3e6"}
+  @theme_colors %{"serie-a" => "#221d55", "serie-b" => "#ffd23f"}
 
   def competitions, do: @competitions
 
   def competition_name(key), do: Keyword.fetch!(@competitions, key)
 
-  def theme_color(slug), do: Map.get(@theme_colors, slug, "#edf1f4")
+  def theme_color(slug), do: Map.get(@theme_colors, slug, "#f4f2fb")
+
+  attr :kit, :map,
+    default: nil,
+    doc: "a kit from `Palermo.League.Kits.kit/1`; nil draws a grey shirt"
+
+  attr :class, :any, default: "size-5"
+
+  @doc "A club's shirt in its kit."
+  def shirt(assigns) do
+    ~H"""
+    <span class={["kit", @class]} style={Kit.shirt_style(@kit)} aria-hidden="true">
+      <i class="kit-body"></i><i class="kit-sleeves"></i><i class="kit-trim"></i>
+    </span>
+    """
+  end
 
   attr :name, :string, required: true
   attr :slug, :string, required: true
+  attr :season, :integer, required: true
   attr :divisions, :list, required: true
   attr :checked_at, :any, default: nil
 
@@ -30,30 +47,29 @@ defmodule PalermoWeb.LeagueComponents do
       id="division-hero"
       phx-hook=".ThemeColor"
       data-theme-color={theme_color(@slug)}
-      class="overflow-hidden bg-(--field) text-(--on-field)"
+      class="dots bg-(--field) text-(--on-field)"
     >
-      <div class="relative mx-auto max-w-2xl px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-9">
-        <span
-          class="pointer-events-none absolute -right-5 -bottom-[5.75rem] text-[13rem] leading-none font-black text-(--glyph) select-none stretch-wide"
-          aria-hidden="true"
-        >
-          {String.last(@name)}
-        </span>
-
-        <div class="relative flex items-center justify-between gap-3">
+      <div class="relative mx-auto max-w-2xl px-4 pt-[max(0.75rem,env(safe-area-inset-top))] pb-8">
+        <div class="flex items-center justify-between gap-3">
           <.link
             navigate={~p"/"}
-            class="-ml-2 rounded-full px-2 py-2 text-[0.95rem] font-bold transition-opacity hover:opacity-75"
+            class="-ml-2 rounded-lg px-2 py-2 text-[0.95rem] font-bold transition-opacity hover:opacity-75"
           >
             Liga Palermo
           </.link>
           <.division_switch divisions={@divisions} current={@slug} />
         </div>
 
-        <h1 class="relative mt-7 text-[clamp(2.75rem,14vw,4.5rem)] leading-[0.88] font-black tracking-[-0.02em] stretch-wide">
+        <h1 class="mt-7 text-[clamp(2.75rem,14vw,4.5rem)] leading-[0.88] font-black tracking-[-0.02em] text-(--field-title) stretch-wide">
           {@name}
         </h1>
-        <p id="updated-at" class="relative mt-3 text-[0.95rem] font-medium opacity-80">
+        <span
+          class="absolute right-5 bottom-[4.4rem] rotate-[8deg] rounded-md bg-stamp px-2.5 py-1.5 text-[0.9rem] leading-none font-extrabold text-white shadow-[0_2px_0_var(--color-ink)]"
+          aria-hidden="true"
+        >
+          {@season}
+        </span>
+        <p id="updated-at" class="mt-3 text-[0.95rem] font-medium">
           <%= if @checked_at do %>
             Actualizado {Format.updated(@checked_at)}
           <% else %>
@@ -80,10 +96,7 @@ defmodule PalermoWeb.LeagueComponents do
 
   def division_switch(assigns) do
     ~H"""
-    <nav
-      class="flex rounded-full p-1 ring-1 ring-(--on-field)/25 ring-inset"
-      aria-label="Divisiones"
-    >
+    <nav class="flex gap-1.5" aria-label="Divisiones">
       <.link
         :for={division <- @divisions}
         id={"nav-#{division.slug}"}
@@ -91,10 +104,10 @@ defmodule PalermoWeb.LeagueComponents do
         aria-current={division.slug == @current && "page"}
         aria-label={division.name}
         class={[
-          "grid h-8 min-w-12 place-items-center rounded-full px-3 text-[0.95rem] font-extrabold transition-colors stretch-wide",
+          "grid h-8 min-w-10 place-items-center rounded-[0.6rem] px-2.5 text-[0.9rem] font-extrabold shadow-[0_2px_0_var(--color-ink)] ring-2 ring-ink ring-inset transition-transform stretch-wide active:translate-y-0.5 active:shadow-none",
           if(division.slug == @current,
-            do: "bg-(--on-field) text-(--field)",
-            else: "hover:bg-(--on-field)/10"
+            do: "bg-(--field-title) text-(--field)",
+            else: "bg-white text-ink"
           )
         ]}
       >
@@ -113,21 +126,17 @@ defmodule PalermoWeb.LeagueComponents do
   def dock(assigns) do
     ~H"""
     <div class="fixed inset-x-0 bottom-0 z-30 px-2 pb-[max(0.5rem,env(safe-area-inset-bottom))]">
-      <div class="mx-auto grid max-w-2xl gap-1.5 rounded-[1.6rem] bg-navy p-1.5 text-white shadow-[0_18px_40px_-12px_rgb(15_42_77/0.55)]">
-        <nav
-          id="competition-tabs"
-          class="grid grid-cols-3 rounded-full bg-white/8 p-0.5"
-          aria-label="Torneo"
-        >
+      <div class="mx-auto grid max-w-2xl gap-1.5 rounded-[1.4rem] bg-ink p-1.5 text-white shadow-[0_4px_0_#120f33]">
+        <nav id="competition-tabs" class="grid grid-cols-3 gap-1" aria-label="Torneo">
           <.link
             :for={{key, label, path} <- @competition_tabs}
             id={"competition-tabs-#{key}"}
             patch={path}
             aria-current={key == @competition && "true"}
             class={[
-              "grid h-9 place-items-center rounded-full text-[0.9rem] font-semibold transition-colors",
+              "grid h-9 place-items-center rounded-xl text-[0.9rem] font-bold transition-colors",
               if(key == @competition,
-                do: "bg-white text-navy",
+                do: "bg-white text-ink",
                 else: "text-white/75 hover:text-white"
               )
             ]}
@@ -148,9 +157,9 @@ defmodule PalermoWeb.LeagueComponents do
             patch={path}
             aria-current={key == @table && "true"}
             class={[
-              "grid h-11 shrink-0 place-items-center rounded-full px-4 text-[1.05rem] font-bold transition-colors stretch-narrow",
+              "grid h-11 shrink-0 place-items-center rounded-xl px-4 text-[1.05rem] font-extrabold transition-colors stretch-narrow",
               if(key == @table,
-                do: "bg-celeste text-navy",
+                do: "bg-album text-ink",
                 else: "text-white/75 hover:bg-white/8 hover:text-white"
               )
             ]}
@@ -178,15 +187,22 @@ defmodule PalermoWeb.LeagueComponents do
     """
   end
 
-  attr :id, :string, required: true
-  attr :rows, :any, required: true, doc: "a stream of `%{id:, row:, path:}`"
+  @columns "grid-cols-[1.75rem_minmax(0,1fr)_repeat(3,1.75rem)_2.25rem_2.1rem]"
 
-  @doc "A standings table as a list of rows; each row opens the team sheet."
+  attr :id, :string, required: true
+  attr :rows, :any, required: true, doc: "a stream of `%{id:, row:, path:, kit:}`"
+
+  @doc "A standings table as a list of sticker rows; each row opens the team sheet."
   def standings(assigns) do
+    assigns = assign(assigns, :columns, @columns)
+
     ~H"""
     <div>
       <div
-        class="grid grid-cols-[1.75rem_minmax(0,1fr)_repeat(3,1.75rem)_2.25rem_2.1rem] gap-x-1 border-b border-line px-3 pb-2 text-[0.8rem] font-semibold text-muted"
+        class={[
+          "grid gap-x-1 px-3 pb-2 text-[0.78rem] font-bold text-muted",
+          @columns
+        ]}
         aria-hidden="true"
       >
         <span class="text-center">#</span>
@@ -197,37 +213,41 @@ defmodule PalermoWeb.LeagueComponents do
         <span class="text-right">Dif</span>
         <span class="text-right">Pts</span>
       </div>
-      <ol id={@id} phx-update="stream" class="divide-y divide-line">
-        <li id={"#{@id}-empty"} class="hidden px-3 py-6 text-muted only:block">
+      <ol id={@id} phx-update="stream" class="grid gap-1">
+        <li id={"#{@id}-empty"} class="hidden rounded-xl bg-white px-3 py-6 text-muted only:block">
           Esta tabla todavía no tiene partidos.
         </li>
         <li :for={{dom_id, entry} <- @rows} id={dom_id}>
           <.link
             patch={entry.path}
-            class="grid min-h-13 grid-cols-[1.75rem_minmax(0,1fr)_repeat(3,1.75rem)_2.25rem_2.1rem] items-center gap-x-1 px-3 text-[0.92rem] tabular-nums transition-colors hover:bg-cloud active:bg-celeste/25"
+            class={[
+              "grid min-h-12 items-center gap-x-1 rounded-xl bg-white px-2 text-[0.92rem] text-muted tabular-nums shadow-[0_1px_0_rgb(34_29_85/0.12)] transition-transform active:scale-[0.98]",
+              @columns
+            ]}
           >
-            <span class="grid place-items-center">
-              <span class={[
-                "grid size-7 place-items-center rounded-full text-[0.95rem] font-bold stretch-narrow",
-                if(entry.row.position == 1, do: "bg-sol text-navy", else: "text-muted")
-              ]}>
-                {entry.row.position}
+            <span class={[
+              "grid h-7 place-items-center rounded-lg text-[0.95rem] font-extrabold stretch-narrow",
+              if(entry.row.position == 1, do: "bg-album text-ink", else: "text-muted")
+            ]}>
+              {entry.row.position}
+            </span>
+            <span class="flex min-w-0 items-center gap-1.5">
+              <.shirt kit={entry.kit} class="size-[1.2rem]" />
+              <span class="truncate text-[1.05rem] font-bold text-ink stretch-narrow">
+                {entry.row.team}
               </span>
             </span>
-            <span class="truncate text-[1.12rem] font-semibold stretch-narrow">{entry.row.team}</span>
-            <span class="text-right text-muted">
-              <span class="sr-only">jugados</span>{entry.row.played}
-            </span>
-            <span class="text-right text-muted">
+            <span class="text-right"><span class="sr-only">jugados</span>{entry.row.played}</span>
+            <span class="text-right">
               <span class="sr-only">goles a favor</span>{entry.row.goals_for}
             </span>
-            <span class="text-right text-muted">
+            <span class="text-right">
               <span class="sr-only">goles en contra</span>{entry.row.goals_against}
             </span>
-            <span class="text-right text-muted">
+            <span class="text-right">
               <span class="sr-only">diferencia</span>{Format.signed(entry.row.goal_difference)}
             </span>
-            <span class="text-right text-[1.12rem] font-extrabold">
+            <span class="text-right text-[1.05rem] font-black text-ink">
               {entry.row.points}<span class="sr-only"> puntos</span>
             </span>
           </.link>
@@ -238,12 +258,13 @@ defmodule PalermoWeb.LeagueComponents do
   end
 
   attr :sheet, :map, required: true
+  attr :kits, :map, required: true
   attr :close_path, :string, required: true
 
   @doc """
-  A bottom sheet over the table: a team's results and pending opponents, or a
-  club's points per category on the general table. Its URL is the table's
-  plus `?equipo=`, so the back button closes it.
+  A bottom sheet over the table, led by the club's sticker: a team's results
+  and pending opponents, or a club's points per category on the general table.
+  Its URL is the table's plus `?equipo=`, so the back button closes it.
   """
   def team_sheet(assigns) do
     ~H"""
@@ -272,7 +293,7 @@ defmodule PalermoWeb.LeagueComponents do
       <.link
         id="team-sheet-backdrop"
         patch={@close_path}
-        class="sheet-backdrop absolute inset-0 bg-navy/45"
+        class="sheet-backdrop absolute inset-0 bg-ink/55"
         aria-hidden="true"
         tabindex="-1"
       ></.link>
@@ -281,57 +302,64 @@ defmodule PalermoWeb.LeagueComponents do
         id="team-sheet-panel"
         phx-hook=".DragToClose"
         tabindex="-1"
-        class="sheet-panel outline-none absolute inset-x-0 bottom-0 mx-auto max-h-[88svh] max-w-2xl overflow-y-auto overscroll-contain rounded-t-[1.75rem] bg-white pb-[max(1.25rem,env(safe-area-inset-bottom))]"
+        class="sheet-panel absolute inset-x-0 bottom-0 mx-auto max-h-[92svh] max-w-2xl overflow-y-auto overscroll-contain rounded-t-[1.5rem] bg-paper pb-[max(1.25rem,env(safe-area-inset-bottom))] outline-none"
       >
-        <div data-drag class="sticky top-0 z-10 bg-white px-4 pt-2.5 pb-3">
+        <div data-drag class="relative px-4 pt-2.5 pb-1">
           <span class="mx-auto block h-1.5 w-10 rounded-full bg-line" aria-hidden="true"></span>
-          <div class="mt-3 flex items-start gap-3">
-            <span class={[
-              "grid size-11 shrink-0 place-items-center rounded-full text-xl font-extrabold stretch-narrow",
-              if(@sheet.row.position == 1, do: "bg-sol", else: "bg-cloud")
-            ]}>
-              {@sheet.row.position}<span class="sr-only">º</span>
+          <.link
+            id="team-sheet-close"
+            data-close
+            patch={@close_path}
+            class="absolute top-3 right-3 z-10 grid size-10 place-items-center rounded-full bg-white ring-2 ring-ink ring-inset transition-transform active:scale-95"
+            aria-label="Cerrar"
+          >
+            <.icon name="hero-x-mark-mini" class="size-5" />
+          </.link>
+
+          <div
+            class="sticker relative mx-auto mt-3 h-52 w-[min(17rem,100%-5rem)] -rotate-2 overflow-hidden rounded-2xl border-[6px] border-white shadow-[0_8px_20px_-8px_rgb(34_29_85/0.5)]"
+            style={Kit.card_style(@kits[@sheet.row.team])}
+          >
+            <span class="absolute top-2 left-2 z-10 grid size-10 place-items-center rounded-full bg-white text-[1.05rem] font-black text-ink ring-2 ring-ink stretch-narrow">
+              {@sheet.row.position}º
             </span>
-            <div class="min-w-0 flex-1">
-              <h2 id="team-sheet-title" class="text-[1.7rem] leading-tight font-bold stretch-narrow">
+            <span class="absolute top-4 left-1/2 grid size-32 -translate-x-1/2 place-items-center rounded-full bg-white shadow-[inset_0_0_0_2px_rgb(34_29_85/0.12)]">
+              <.shirt kit={@kits[@sheet.row.team]} class="size-28" />
+            </span>
+            <div class="absolute inset-x-0 bottom-0 bg-ink px-2 pt-2 pb-2.5 text-center">
+              <h2
+                id="team-sheet-title"
+                class="truncate text-[1.35rem] leading-none font-black text-album"
+              >
                 {@sheet.row.team}
               </h2>
-              <p class="text-[0.92rem] text-muted">{@sheet.context}</p>
+              <p class="mt-1 text-[0.75rem] font-semibold text-white">{@sheet.context}</p>
             </div>
-            <.link
-              id="team-sheet-close"
-              data-close
-              patch={@close_path}
-              class="-mr-1 grid size-10 shrink-0 place-items-center rounded-full bg-cloud transition-colors hover:bg-line"
-              aria-label="Cerrar"
-            >
-              <.icon name="hero-x-mark-mini" class="size-5" />
-            </.link>
           </div>
         </div>
 
-        <div class="grid gap-7 px-4 pt-1">
+        <div class="grid gap-6 px-3 pt-4">
           <.stat_grid row={@sheet.row} />
 
           <section :if={@sheet.kind == :club} id="club-categories">
-            <h3 class="mb-1 text-[1.05rem] font-bold">Puntos por categoría</h3>
-            <ol class="divide-y divide-line">
+            <h3 class="mb-2 px-1 text-[1.05rem] font-extrabold">Puntos por categoría</h3>
+            <ol class="grid gap-1">
               <li :for={category <- @sheet.categories}>
                 <.link
                   :if={category.row}
                   id={"club-category-#{category.name}"}
                   patch={category.path}
-                  class="-mx-2 grid min-h-12 grid-cols-[4rem_minmax(0,1fr)_auto] items-center gap-3 rounded-lg px-2 tabular-nums transition-colors hover:bg-cloud"
+                  class="grid min-h-12 grid-cols-[4rem_minmax(0,1fr)_auto] items-center gap-3 rounded-xl bg-white px-3 tabular-nums shadow-[0_1px_0_rgb(34_29_85/0.12)] transition-transform active:scale-[0.98]"
                 >
-                  <span class="text-[1.12rem] font-bold stretch-narrow">{category.name}</span>
+                  <span class="text-[1.12rem] font-black stretch-narrow">{category.name}</span>
                   <span class="text-muted">{category.row.position}º en la tabla</span>
-                  <span class="text-[1.12rem] font-extrabold">{category.row.points} pts</span>
+                  <span class="text-[1.12rem] font-black">{category.row.points} pts</span>
                 </.link>
                 <p
                   :if={!category.row}
-                  class="grid min-h-12 grid-cols-[4rem_minmax(0,1fr)] items-center gap-3 text-muted"
+                  class="grid min-h-12 grid-cols-[4rem_minmax(0,1fr)] items-center gap-3 rounded-xl border-2 border-dashed border-line px-3 text-muted"
                 >
-                  <span class="text-[1.12rem] font-bold stretch-narrow">{category.name}</span>
+                  <span class="text-[1.12rem] font-black stretch-narrow">{category.name}</span>
                   <span>No juega esta categoría</span>
                 </p>
               </li>
@@ -339,26 +367,29 @@ defmodule PalermoWeb.LeagueComponents do
           </section>
 
           <section :if={@sheet.kind == :team} id="team-played">
-            <h3 class="mb-1 text-[1.05rem] font-bold">Partidos</h3>
-            <ol :if={@sheet.entry.played != []} class="divide-y divide-line">
-              <li :for={match <- @sheet.entry.played}><.played_match match={match} /></li>
+            <h3 class="mb-2 px-1 text-[1.05rem] font-extrabold">Partidos</h3>
+            <ol :if={@sheet.entry.played != []} class="grid gap-1">
+              <li :for={match <- @sheet.entry.played}>
+                <.played_match match={match} kit={@kits[match.opponent]} />
+              </li>
             </ol>
-            <p :if={@sheet.entry.played == []} class="py-2 text-muted">
+            <p :if={@sheet.entry.played == []} class="px-1 text-muted">
               Todavía no jugó en este torneo.
             </p>
           </section>
 
           <section :if={@sheet.kind == :team} id="team-pending">
-            <h3 class="text-[1.05rem] font-bold">Le falta jugar con</h3>
-            <ul :if={@sheet.entry.pending != []} class="mt-2.5 flex flex-wrap gap-1.5">
+            <h3 class="px-1 text-[1.05rem] font-extrabold">Le falta jugar con</h3>
+            <ul :if={@sheet.entry.pending != []} class="mt-2 flex flex-wrap gap-1.5">
               <li
                 :for={opponent <- @sheet.entry.pending}
-                class="rounded-full border border-line px-3 py-1 text-[1.02rem] font-semibold stretch-narrow"
+                class="flex items-center gap-1.5 rounded-xl bg-white py-1.5 pr-3 pl-2 text-[1.02rem] font-bold shadow-[0_1px_0_rgb(34_29_85/0.12)] stretch-narrow"
               >
+                <.shirt kit={@kits[opponent]} class="size-[1.1rem]" />
                 {opponent}
               </li>
             </ul>
-            <p :if={@sheet.entry.pending == []} class="mt-1 text-muted">
+            <p :if={@sheet.entry.pending == []} class="mt-1 px-1 text-muted">
               Ya jugó con todos los equipos de la categoría.
             </p>
           </section>
@@ -366,7 +397,7 @@ defmodule PalermoWeb.LeagueComponents do
       </div>
 
       <script :type={Phoenix.LiveView.ColocatedHook} name=".DragToClose">
-        // Pull the sheet down by its header to close it.
+        // Pull the sheet down by its top to close it.
         export default {
           mounted() {
             const handle = this.el.querySelector("[data-drag]")
@@ -408,15 +439,18 @@ defmodule PalermoWeb.LeagueComponents do
 
   defp stat_grid(assigns) do
     ~H"""
-    <dl class="grid grid-cols-4 gap-px overflow-hidden rounded-2xl bg-line ring-1 ring-line">
+    <dl class="grid grid-cols-4 gap-1">
       <div
         :for={{label, value, strong?} <- stats(@row)}
-        class={["grid gap-1 px-2.5 py-2.5", if(strong?, do: "bg-navy text-white", else: "bg-white")]}
+        class={[
+          "grid gap-0.5 rounded-xl px-2.5 py-2 shadow-[0_1px_0_rgb(34_29_85/0.12)]",
+          if(strong?, do: "bg-ink text-album", else: "bg-white")
+        ]}
       >
-        <dt class={["text-[0.78rem]", if(strong?, do: "text-white/70", else: "text-muted")]}>
+        <dt class={["text-[0.75rem]", if(strong?, do: "text-white", else: "text-muted")]}>
           {label}
         </dt>
-        <dd class="text-[1.6rem] leading-none font-extrabold tabular-nums stretch-narrow">
+        <dd class="text-[1.55rem] leading-none font-black tabular-nums stretch-narrow">
           {value}
         </dd>
       </div>
@@ -438,38 +472,43 @@ defmodule PalermoWeb.LeagueComponents do
   end
 
   attr :match, :map, required: true
+  attr :kit, :map, default: nil
 
   defp played_match(%{match: %{details: nil}} = assigns) do
     ~H"""
-    <div class="grid min-h-14 grid-cols-[1.75rem_minmax(0,1fr)_auto] items-center gap-3 py-2">
+    <div class="grid min-h-14 grid-cols-[1.75rem_minmax(0,1fr)_auto] items-center gap-3 rounded-xl bg-white px-3 py-2 shadow-[0_1px_0_rgb(34_29_85/0.12)]">
       <.result_mark result={@match.result} />
-      <.match_label match={@match} />
-      <span class="text-[1.3rem] font-extrabold tabular-nums stretch-narrow">{@match.score}</span>
+      <.match_label match={@match} kit={@kit} />
+      <span class="text-[1.3rem] font-black tabular-nums stretch-narrow">{@match.score}</span>
     </div>
     """
   end
 
   defp played_match(assigns) do
     ~H"""
-    <details id={@match.id} phx-mounted={JS.ignore_attributes(["open"])} class="group">
-      <summary class="grid min-h-14 cursor-pointer grid-cols-[1.75rem_minmax(0,1fr)_auto_1.25rem] items-center gap-3 py-2">
+    <details
+      id={@match.id}
+      phx-mounted={JS.ignore_attributes(["open"])}
+      class="group rounded-xl bg-white shadow-[0_1px_0_rgb(34_29_85/0.12)]"
+    >
+      <summary class="grid min-h-14 cursor-pointer grid-cols-[1.75rem_minmax(0,1fr)_auto_1.25rem] items-center gap-3 px-3 py-2">
         <.result_mark result={@match.result} />
-        <.match_label match={@match} />
-        <span class="text-[1.3rem] font-extrabold tabular-nums stretch-narrow">{@match.score}</span>
+        <.match_label match={@match} kit={@kit} />
+        <span class="text-[1.3rem] font-black tabular-nums stretch-narrow">{@match.score}</span>
         <.icon
           name="hero-chevron-down-mini"
           class="size-5 text-muted transition-transform group-open:rotate-180"
         />
       </summary>
 
-      <div class="mb-3 grid gap-3 rounded-2xl bg-cloud p-3.5">
+      <div class="mx-2 mb-2 grid gap-3 rounded-lg bg-paper p-3">
         <p :if={@match.when_where != ""} class="text-[0.92rem] text-muted">{@match.when_where}</p>
         <p :if={@match.sheet_score} class="text-[0.92rem]">
           La planilla de {@match.details.source_team} lo tiene {@match.sheet_score}.
         </p>
 
         <section>
-          <h4 class="mb-1.5 font-semibold">Goles de {@match.details.source_team}</h4>
+          <h4 class="mb-1.5 font-bold">Goles de {@match.details.source_team}</h4>
           <ul :if={@match.details.goals != []} class="grid gap-1">
             <li :for={goal <- @match.details.goals} class="flex items-baseline justify-between gap-3">
               <span>{goal.player}</span>
@@ -481,19 +520,21 @@ defmodule PalermoWeb.LeagueComponents do
           <p :if={@match.details.goals == []} class="text-muted">Sin goleadores cargados.</p>
         </section>
 
-        <p :if={@match.details.note} class="border-l-3 border-sol pl-2.5">{@match.details.note}</p>
+        <p :if={@match.details.note} class="border-l-3 border-stamp pl-2.5">{@match.details.note}</p>
       </div>
     </details>
     """
   end
 
   attr :match, :map, required: true
+  attr :kit, :map, default: nil
 
   defp match_label(assigns) do
     ~H"""
     <span class="min-w-0">
-      <span class="block truncate text-[1.08rem] font-semibold stretch-narrow">
-        {@match.opponent}
+      <span class="flex items-center gap-1.5">
+        <.shirt kit={@kit} class="size-[1.1rem]" />
+        <span class="truncate text-[1.08rem] font-bold stretch-narrow">{@match.opponent}</span>
       </span>
       <span class="block text-[0.85rem] text-muted">
         {@match.round}, {if @match.home?, do: "de local", else: "de visitante"}
@@ -508,7 +549,7 @@ defmodule PalermoWeb.LeagueComponents do
     ~H"""
     <span
       class={[
-        "grid size-7 place-items-center rounded-lg text-[0.85rem] font-extrabold text-white",
+        "grid size-7 place-items-center rounded-lg text-[0.85rem] font-black text-white",
         case @result do
           :won -> "bg-win"
           :drawn -> "bg-draw"

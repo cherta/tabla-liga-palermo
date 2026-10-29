@@ -14,7 +14,7 @@ defmodule PalermoWeb.PageControllerTest do
 
     document = conn |> get(~p"/") |> html_response(200) |> LazyHTML.from_document()
 
-    assert document |> LazyHTML.query("#pick-serie-b strong") |> LazyHTML.text() ==
+    assert document |> LazyHTML.query("#pick-serie-b strong") |> LazyHTML.text() |> String.trim() ==
              "EXPLORADORES"
   end
 end

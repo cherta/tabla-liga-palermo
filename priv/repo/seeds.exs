@@ -1,11 +1,9 @@
-# Script for populating the database. You can run it as:
+# Gives imported clubs without a kit the one we know for them
+# (priv/data/club_kits.json). Safe to run again: edited kits are kept.
 #
 #     mix run priv/repo/seeds.exs
-#
-# Inside the script, you can read and write to any of your
-# repositories directly:
-#
-#     Palermo.Repo.insert!(%Palermo.SomeSchema{})
-#
-# We recommend using the bang functions (`insert!`, `update!`
-# and so on) as they will fail if something goes wrong.
+
+for division <- Palermo.League.list_divisions!() do
+  count = Palermo.League.Kits.fill_missing(division.id)
+  IO.puts("#{division.name}: #{count} kits filled in")
+end

@@ -17,7 +17,8 @@ defmodule PalermoWeb.PageController do
           name: config.name,
           checked_at: summary && summary.checked_at,
           competition: summary && summary.default_competition,
-          leader: leader
+          leader: leader,
+          leader_kit: leader && summary.kits[leader.team]
         }
       end
 

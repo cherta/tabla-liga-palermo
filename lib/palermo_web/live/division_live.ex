@@ -23,6 +23,7 @@ defmodule PalermoWeb.DivisionLive do
      |> assign(
        slug: slug,
        name: config.name,
+       season: config.season,
        divisions: divisions,
        page_title: "#{config.name} #{config.season}",
        page_description:
@@ -75,8 +76,16 @@ defmodule PalermoWeb.DivisionLive do
     if socket.assigns.loaded == {table, competition} do
       socket
     else
+      kits = if summary, do: summary.kits, else: %{}
+
       entries =
-        Enum.map(entries, &Map.put(&1, :path, table_path(slug, table, competition, &1.slug)))
+        Enum.map(
+          entries,
+          &Map.merge(&1, %{
+            path: table_path(slug, table, competition, &1.slug),
+            kit: kits[&1.row.team]
+          })
+        )
 
       socket
       |> assign(loaded: {table, competition})
@@ -141,19 +150,16 @@ defmodule PalermoWeb.DivisionLive do
       <.division_band
         name={@name}
         slug={@slug}
+        season={@season}
         divisions={@divisions}
         checked_at={@summary && @summary.checked_at}
       />
 
       <main class="mx-auto w-full max-w-2xl px-2 pb-[calc(9.5rem+env(safe-area-inset-bottom))]">
         <%= if @summary do %>
-          <section
-            id="table-panel"
-            aria-labelledby="table-title"
-            class="relative -mt-4 overflow-hidden rounded-[1.4rem] bg-white pb-1 shadow-[0_1px_0_var(--color-line),0_14px_34px_-22px_rgb(15_42_77/0.45)]"
-          >
-            <header class="px-4 pt-4 pb-3">
-              <h2 id="table-title" class="text-[1.45rem] leading-tight font-bold">
+          <section id="table-panel" aria-labelledby="table-title">
+            <header class="px-2 pt-4 pb-3">
+              <h2 id="table-title" class="text-[1.45rem] leading-tight font-extrabold">
                 {table_heading(@table, @competition)}
               </h2>
               <p class="mt-0.5 text-[0.92rem] text-muted">
@@ -183,11 +189,11 @@ defmodule PalermoWeb.DivisionLive do
             }
           />
 
-          <.team_sheet :if={@sheet} sheet={@sheet} close_path={@close_path} />
+          <.team_sheet :if={@sheet} sheet={@sheet} kits={@summary.kits} close_path={@close_path} />
         <% else %>
           <p
             id="not-imported"
-            class="relative -mt-4 rounded-[1.4rem] bg-white p-5 text-[1.05rem] shadow-[0_1px_0_var(--color-line)]"
+            class="mt-4 rounded-xl bg-white p-5 text-[1.05rem] shadow-[0_1px_0_rgb(34_29_85/0.12)]"
           >
             Estamos trayendo las tablas de la liga. La página se actualiza sola cuando lleguen.
           </p>

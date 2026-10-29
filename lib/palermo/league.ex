@@ -14,7 +14,11 @@ defmodule Palermo.League do
     end
 
     resource Palermo.League.Category
-    resource Palermo.League.Club
+
+    resource Palermo.League.Club do
+      define :update_club_kit, action: :update_kit
+    end
+
     resource Palermo.League.Fixture
     resource Palermo.League.Game
     resource Palermo.League.Standing

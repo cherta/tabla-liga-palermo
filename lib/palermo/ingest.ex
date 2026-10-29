@@ -106,6 +106,8 @@ defmodule Palermo.Ingest do
       |> bulk_create!(Club, :upsert)
       |> Map.new(&{&1.name, &1.id})
 
+    Palermo.League.Kits.fill_missing(division.id)
+
     matches =
       for category <- document.categories,
           competition <- [:apertura, :clausura],

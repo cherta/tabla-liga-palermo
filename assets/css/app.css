@@ -115,43 +115,64 @@
   src: url("/fonts/archivo-latin-wdth-normal.woff2") format("woff2-variations");
 }
 
-/* Uruguay's celeste and the sun of its flag, on a navy ink. */
+/* A sticker album: album yellow and indigo ink on a lilac-white page. */
 @theme {
   --font-sans: "Archivo", ui-sans-serif, system-ui, sans-serif;
-  --color-cloud: #edf1f4;
-  --color-navy: #0f2a4d;
-  --color-celeste: #7db3e6;
-  --color-sol: #f5b82e;
-  --color-muted: #586a7e;
-  --color-line: #dce3ea;
-  --color-win: #1d8656;
-  --color-draw: #7f8c9b;
-  --color-loss: #cc4134;
+  --color-paper: #f4f2fb;
+  --color-ink: #221d55;
+  --color-album: #ffd23f;
+  --color-stamp: #e8473c;
+  --color-muted: #5f5a8c;
+  --color-line: #e3e0f0;
+  --color-win: #1d9a5f;
+  --color-draw: #8d89ad;
+  --color-loss: #e8473c;
 }
 
 @utility stretch-narrow { font-stretch: 80%; }
 @utility stretch-wide { font-stretch: 125%; }
 
-/* Each division's band: Serie B (default) celeste, Serie A navy. */
+/* Each division's band: Serie B (default) album yellow, Serie A indigo. */
 .league {
-  --field: var(--color-celeste);
-  --on-field: var(--color-navy);
-  --glyph: rgb(255 255 255 / 0.3);
+  --field: var(--color-album);
+  --on-field: var(--color-ink);
+  --field-title: var(--color-ink);
+  --dots: rgb(34 29 85 / 0.13);
 
-  background: var(--color-cloud);
-  color: var(--color-navy);
+  background: var(--color-paper);
+  color: var(--color-ink);
 }
 
 .serie-a {
-  --field: var(--color-navy);
+  --field: var(--color-ink);
   --on-field: #fff;
-  --glyph: rgb(125 179 230 / 0.2);
+  --field-title: var(--color-album);
+  --dots: rgb(255 255 255 / 0.09);
 }
+
+/* Printed-dot texture of the album's coloured pages. */
+.dots { background-image: radial-gradient(var(--dots) 1.3px, transparent 1.6px); background-size: 9px 9px; }
+
+/* A club shirt drawn from its kit (PalermoWeb.Kit): three masked layers. */
+.kit {
+  position: relative;
+  display: inline-block;
+  flex: none;
+  aspect-ratio: 1;
+  filter: drop-shadow(0 0 0.6px rgb(34 29 85 / 0.75));
+}
+.kit > i { position: absolute; inset: 0; -webkit-mask: center / contain no-repeat; mask: center / contain no-repeat; }
+.kit > .kit-body { -webkit-mask-image: url("/images/kit/body.svg"); mask-image: url("/images/kit/body.svg"); background: var(--kit-body); }
+.kit > .kit-sleeves { -webkit-mask-image: url("/images/kit/sleeves.svg"); mask-image: url("/images/kit/sleeves.svg"); background: var(--kit-sleeves); }
+.kit > .kit-trim { -webkit-mask-image: url("/images/kit/collar.svg"); mask-image: url("/images/kit/collar.svg"); background: var(--kit-trim); }
+
+/* The club's sticker: its kit pattern, a white border and a slight tilt. */
+.sticker { background: var(--card); }
 
 body { -webkit-tap-highlight-color: transparent; }
 
 @layer base {
-  :focus-visible { outline: 3px solid var(--color-sol); outline-offset: 2px; }
+  :focus-visible { outline: 3px solid var(--color-stamp); outline-offset: 2px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {

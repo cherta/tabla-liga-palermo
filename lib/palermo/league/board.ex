@@ -13,6 +13,8 @@ defmodule Palermo.League.Board do
 
   use GenServer
 
+  require Ash.Query
+
   alias Palermo.Ingest.{Document, Sources}
   alias Palermo.League.Official
 
@@ -23,8 +25,8 @@ defmodule Palermo.League.Board do
   def start_link(_opts), do: GenServer.start_link(__MODULE__, nil, name: __MODULE__)
 
   @doc """
-  The division's name, season, categories, default competition and update
-  times. `nil` before the first import; raises for unknown slugs.
+  The division's name, season, categories, default competition, update
+  times and club kits (`%{name => kit | nil}`, see `Palermo.League.Kits.kit/1`). `nil` before the first import; raises for unknown slugs.
   """
   def summary(slug), do: read(slug, :summary)
 
@@ -109,7 +111,8 @@ defmodule Palermo.League.Board do
       checked_at: division.checked_at,
       changed_at: division.changed_at,
       categories: Enum.map(document.categories, & &1.name),
-      default_competition: current_competition(document)
+      default_competition: current_competition(document),
+      kits: kits(division)
     }
 
     general =
@@ -122,6 +125,13 @@ defmodule Palermo.League.Board do
           do: {{:category, category.name, competition}, table}
 
     Map.new([{:summary, summary} | general ++ categories])
+  end
+
+  defp kits(division) do
+    Palermo.League.Club
+    |> Ash.Query.filter(division_id == ^division.id)
+    |> Ash.read!()
+    |> Map.new(&{&1.name, Palermo.League.Kits.kit(&1)})
   end
 
   # The Clausura once it has started, otherwise the Apertura.
