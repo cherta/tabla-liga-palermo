@@ -1,0 +1,12 @@
+[tools]
+erlang = "29.1.2"
+elixir = "1.20.4-otp-29"
+
+[env]
+# Pull this checkout's allocated port. Bootstrap a fresh checkout with
+# `MISE_NO_ENV=1 encargado register` so this lookup has something to read.
+ENCARGADO_POSTGRES_DATABASE_PORT = "{{ exec(command='encargado get postgres.ports.database') | trim }}"
+
+[tasks.serve]
+# Keep setup in a separate Mix process from the server.
+run = ["mix local.setup", "mix phx.server"]

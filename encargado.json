@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "project": {
+    "name": "palermo",
+    "description": "Tablas, resultados en vivo y posiciones proyectadas de Liga Palermo"
+  },
+  "services": {
+    "postgres": {
+      "driver": "compose",
+      "role": "dependency",
+      "scope": "worktree",
+      "purpose": "Private development PostgreSQL database",
+      "files": ["compose.yaml"],
+      "ports": { "database": 5432 }
+    },
+    "web": {
+      "driver": "elixir",
+      "role": "workload",
+      "scope": "worktree",
+      "purpose": "Phoenix server: standings, live board and score entry",
+      "dependsOn": ["postgres"],
+      "command": ["mise", "run", "serve"],
+      "environment": { "MIX_ENV": "dev" },
+      "ports": { "http": 4000 },
+      "ready": {
+        "path": "/healthz",
+        "statuses": [200],
+        "timeout": 180,
+        "websocketPath": "/phoenix/live_reload/socket/websocket?vsn=2.0.0"
+      },
+      "urls": ["web"]
+    }
+  }
+}

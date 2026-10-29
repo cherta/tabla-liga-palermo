@@ -1,13 +1,20 @@
 # Tabla Liga Palermo
 
-Tablas, resultados por categoría y cruces pendientes de las series A y B de la Liga Palermo 2026.
+Tablas, resultados por categoría y cruces pendientes de las series A y B de la Liga Palermo 2026, con resultados en vivo reportados por la gente.
 
-- `/`: selector de división
-- `/serie-a/`: tabla de Serie A
-- `/serie-b/`: tabla de Serie B
+This branch rebuilds the site as a Phoenix + Ash + Oban app. The current static Astro site lives in `legacy/` as the reference for the data parser and pages, until the Phoenix app reaches parity.
 
-Para actualizar ambos conjuntos de datos desde Liga Palermo:
+## Development
+
+The checkout runs under [Encargado](https://github.com/ingenious-agency/encargado), which owns its Postgres container, ports and the private tailnet URL.
 
 ```sh
-npm run update:data
+MISE_NO_ENV=1 encargado register   # first time in a fresh checkout or worktree
+encargado expose web               # first time: claims the tailnet URL
+encargado dev web                  # starts Postgres, runs setup and migrations, starts Phoenix
+encargado urls
+encargado logs web -f
+encargado stop
 ```
+
+Run tests with `mise exec -- mix test`, and `mise exec -- mix precommit` before committing. Mise reads this checkout's Postgres port from Encargado.
