@@ -1,48 +1,45 @@
 <Layouts.app flash={@flash}>
-  <main class="grid min-h-svh place-items-center p-4">
-    <section
-      id="division-picker"
-      class="hero-panel w-full max-w-2xl border border-(--hero-border) p-[clamp(1.25rem,5vw,2.6rem)] text-white shadow-[0_18px_42px_rgba(6,43,73,0.18)]"
-      aria-labelledby="page-title"
+  <main class="mx-auto w-full max-w-2xl px-4 pt-[max(1.25rem,env(safe-area-inset-top))] pb-10">
+    <p class="text-[0.95rem] font-bold">Liga Palermo</p>
+    <h1
+      id="page-title"
+      class="mt-6 text-[clamp(2.6rem,12vw,4.25rem)] leading-[0.9] font-black tracking-[-0.02em] stretch-wide"
     >
-      <p class="text-xs font-black tracking-[0.13em] text-(--mint) uppercase">
-        Liga Palermo · Temporada 2026
-      </p>
-      <h1
-        id="page-title"
-        class="mt-1.5 max-w-[33rem] text-[clamp(2.5rem,10vw,4.8rem)] leading-[0.95] font-black tracking-[-0.065em]"
-      >
-        ¿Qué tabla querés ver?
-      </h1>
-      <p class="mt-4 max-w-[32rem] leading-normal text-(--hero-copy)">
-        Elegí una división para consultar la tabla general, las posiciones por categoría y todos los resultados.
-      </p>
+      Tablas 2026
+    </h1>
+    <p class="mt-3 max-w-[30rem] text-[1.05rem] text-muted">
+      Posiciones, resultados y partidos que faltan, por serie y por categoría.
+    </p>
 
-      <nav class="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Elegir división">
-        <.link
-          :for={division <- @divisions}
-          id={"pick-#{division.slug}"}
-          navigate={~p"/#{division.slug}"}
-          class={[
-            "#{division.slug}-choice group grid min-h-24 grid-cols-[auto_minmax(0,1fr)_auto] items-center gap-3 border border-white/25 bg-white/10 p-3.5 text-white transition duration-150",
-            "hover:-translate-y-0.5 hover:border-(--mint) hover:bg-white/15 focus-visible:-translate-y-0.5 focus-visible:border-(--mint) focus-visible:outline-none"
-          ]}
+    <nav id="division-picker" class="mt-8 grid gap-3 sm:grid-cols-2" aria-label="Elegir serie">
+      <.link
+        :for={division <- @divisions}
+        id={"pick-#{division.slug}"}
+        navigate={~p"/#{division.slug}"}
+        class={[
+          division.slug,
+          "group relative isolate flex min-h-60 flex-col overflow-hidden rounded-[1.6rem] bg-(--field) p-5 text-(--on-field) transition-transform duration-200 active:scale-[0.985] motion-safe:hover:-translate-y-0.5"
+        ]}
+      >
+        <span
+          class="pointer-events-none absolute -right-4 -bottom-16 -z-10 text-[15rem] leading-none font-black text-(--glyph) transition-transform duration-300 select-none stretch-wide motion-safe:group-hover:-translate-y-1"
+          aria-hidden="true"
         >
-          <span class="grid size-12 place-items-center bg-(--brand) text-2xl font-black">
-            {String.last(division.name)}
-          </span>
-          <span>
-            <strong class="block text-lg">{division.name}</strong>
-            <small class="mt-0.5 block text-xs text-(--hero-copy)">Ver tabla y resultados</small>
-          </span>
-          <span
-            class="text-2xl font-black text-(--mint) transition group-hover:translate-x-0.5"
-            aria-hidden="true"
-          >
-            →
-          </span>
-        </.link>
-      </nav>
-    </section>
+          {String.last(division.name)}
+        </span>
+        <span class="text-[1.9rem] leading-none font-black stretch-wide">{division.name}</span>
+        <span class="mt-auto max-w-[15rem] text-[1.02rem] leading-snug">
+          <%= if division.leader do %>
+            <strong class="text-[1.3rem] font-bold stretch-narrow">{division.leader.team}</strong>
+            va primero en el {PalermoWeb.LeagueComponents.competition_name(division.competition)} con {division.leader.points} puntos.
+          <% else %>
+            Todavía no trajimos las tablas.
+          <% end %>
+        </span>
+        <span :if={division.checked_at} class="mt-2 text-[0.88rem] opacity-75">
+          Actualizado {PalermoWeb.Format.updated(division.checked_at)}
+        </span>
+      </.link>
+    </nav>
   </main>
 </Layouts.app>

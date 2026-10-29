@@ -36,7 +36,7 @@ defmodule PalermoWeb.DivisionLiveTest do
     assert has_element?(view, "#table-tabs-general[aria-current]")
     assert has_element?(view, "#competition-tabs-clausura[aria-current]")
     assert has_element?(view, "#general-rows #general-exploradores")
-    assert has_element?(view, "#updated-at", "Actualizado:")
+    assert has_element?(view, "#updated-at", "Actualizado")
   end
 
   test "switches category and competition through the URL", %{conn: conn} do
@@ -52,15 +52,48 @@ defmodule PalermoWeb.DivisionLiveTest do
     assert has_element?(view, "#table-tabs-2018[aria-current]")
   end
 
-  test "shows a team's results with scorer details where published", %{conn: conn} do
+  test "a team row opens its sheet, with scorer details where published", %{conn: conn} do
     import!("serie-b")
     {:ok, view, _html} = live(conn, ~p"/serie-b?#{%{categoria: "2018", torneo: "apertura"}}")
+    refute has_element?(view, "#team-sheet")
 
-    assert has_element?(
-             view,
-             "#team-exploradores details[id^='match-exploradores-']",
-             "Goles de EXPLORADORES"
-           )
+    view |> element("#team-rows #team-exploradores a") |> render_click()
+
+    assert_patch(
+      view,
+      ~p"/serie-b?#{[categoria: "2018", torneo: "apertura", equipo: "exploradores"]}"
+    )
+
+    assert has_element?(view, "#team-sheet-title", "EXPLORADORES")
+    assert has_element?(view, "#team-played details[id^='match-exploradores-']", "Goles de")
+    assert has_element?(view, "#team-pending")
+
+    view |> element("#team-sheet-close") |> render_click()
+    assert_patch(view, ~p"/serie-b?#{%{categoria: "2018", torneo: "apertura"}}")
+    refute has_element?(view, "#team-sheet")
+  end
+
+  test "a club on the general table shows its points per category", %{conn: conn} do
+    import!("serie-b")
+    {:ok, view, _html} = live(conn, ~p"/serie-b?#{[torneo: "clausura", equipo: "exploradores"]}")
+
+    assert has_element?(view, "#team-sheet-title", "EXPLORADORES")
+    view |> element("#club-category-2018") |> render_click()
+
+    assert_patch(
+      view,
+      ~p"/serie-b?#{[categoria: "2018", torneo: "clausura", equipo: "exploradores"]}"
+    )
+
+    assert has_element?(view, "#team-played")
+  end
+
+  test "an unknown team leaves the sheet closed", %{conn: conn} do
+    import!("serie-b")
+    {:ok, view, _html} = live(conn, ~p"/serie-b?#{[torneo: "clausura", equipo: "nadie"]}")
+
+    assert has_element?(view, "#general-rows #general-exploradores")
+    refute has_element?(view, "#team-sheet")
   end
 
   test "falls back to the general table and current competition for unknown params", %{conn: conn} do
