@@ -38,8 +38,9 @@ defmodule Palermo.Ingest.Sources do
 
   def divisions, do: @divisions
 
-  def fetch!(slug),
-    do: Enum.find(@divisions, &(&1.slug == slug)) || raise("Unknown division #{slug}")
+  def find(slug), do: Enum.find(@divisions, &(&1.slug == slug))
+
+  def fetch!(slug), do: find(slug) || raise(ArgumentError, "unknown division #{inspect(slug)}")
 
   def csv_urls(division) do
     %{

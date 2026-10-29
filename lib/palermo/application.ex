@@ -13,6 +13,7 @@ defmodule Palermo.Application do
       {Oban, Application.fetch_env!(:palermo, Oban)},
       {DNSCluster, query: Application.get_env(:palermo, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: Palermo.PubSub},
+      Palermo.League.Board,
       scrape_on_boot(),
       # Start to serve requests, typically the last entry
       PalermoWeb.Endpoint

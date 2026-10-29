@@ -18,3 +18,10 @@ encargado stop
 ```
 
 Run tests with `mise exec -- mix test`, and `mise exec -- mix precommit` before committing. Mise reads this checkout's Postgres port from Encargado.
+
+## How it fits together
+
+- `Palermo.Ingest` fetches the league's published sheets hourly (Oban cron, plus a catch-up on boot), parses them (`Palermo.Ingest.Parser`, held to the legacy scraper's output by golden tests) and imports changes in one transaction.
+- `Palermo.League` stores divisions, clubs, categories, fixtures (club vs club on a fecha) with one game per category, and the official tables as published.
+- `Palermo.Standings` computes tables from results (2 points per win; then goal difference, goals for, head-to-head, name). After each import a job records where the official tables differ, which today means sanctions and games missing from the results sheet.
+- `Palermo.League.Board` caches what the pages show in small slices and tells open pages to refresh after an import. `PalermoWeb.DivisionLive` renders `/serie-a` and `/serie-b` with `?categoria=` and `?torneo=`.

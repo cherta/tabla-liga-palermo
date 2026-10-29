@@ -22,6 +22,8 @@ defmodule PalermoWeb.Router do
     pipe_through :browser
 
     get "/", PageController, :home
+    # One segment only, so it cannot shadow /dev/* or /healthz.
+    live "/:division", DivisionLive
   end
 
   # Other scopes may use custom stacks.

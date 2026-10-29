@@ -2,6 +2,7 @@ import Config
 
 config :palermo, Oban, testing: :manual
 config :palermo, :scrape_on_boot, false
+config :palermo, Palermo.League.Board, cache: false
 
 config :palermo, Palermo.Ingest.Fetcher,
   req_options: [plug: {Req.Test, Palermo.Ingest.Fetcher}, retry: false]
