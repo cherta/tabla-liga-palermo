@@ -376,5 +376,5 @@ Where the server handled it via:
 
 - Development runs under Encargado (`encargado.json`). Start with `encargado dev web`; never run a second `mix phx.server` against the same checkout.
 - Run Mix through mise (`mise exec -- mix ...`) so `ENCARGADO_POSTGRES_DATABASE_PORT` is set.
-- `legacy/` is the old Astro site and Node scraper. Treat it as read-only reference: the Elixir parser must reproduce its output.
+- `legacy/` is the old Astro site and Node scraper, kept as read-only reference. `legacy/golden/run.sh record` refreshes `test/fixtures/liga_palermo` from the live sheets; `Palermo.Ingest.GoldenTest` requires the Elixir parser to reproduce the legacy output for them.
 - The UI is in Spanish (Rioplatense). Code, comments and docs are in English.
