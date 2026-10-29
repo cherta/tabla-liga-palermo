@@ -23,6 +23,7 @@ defmodule PalermoWeb.Kit do
 
   defp body(:stripes, colors), do: bands("90deg", colors, "%")
   defp body(:hoops, colors), do: bands("180deg", colors, "%")
+  defp body(:center_stripe, [first, second | _]), do: center_stripe(first, second)
   defp body(:sash, colors), do: sash(colors)
   defp body(:halves, [first, second | _]), do: halves(first, second)
   defp body(:chevron, [first, second | _]), do: chevron(first, second)
@@ -39,6 +40,7 @@ defmodule PalermoWeb.Kit do
 
   defp card(:stripes, colors), do: bands("90deg", colors, "px")
   defp card(:hoops, colors), do: bands("180deg", colors, "px")
+  defp card(:center_stripe, [first, second | _]), do: center_stripe(first, second)
   defp card(:sash, colors), do: sash(colors)
   defp card(:halves, [first, second | _]), do: halves(first, second)
   defp card(:chevron, [first, second | _]), do: chevron(first, second)
@@ -72,6 +74,10 @@ defmodule PalermoWeb.Kit do
     do: "linear-gradient(to bottom right,#{first} 0 36%,#{second} 36% 56%,#{first} 56%)"
 
   defp sash([first]), do: first
+
+  # One vertical stripe down the middle of the chest.
+  defp center_stripe(first, second),
+    do: "linear-gradient(90deg,#{first} 0 40%,#{second} 40% 60%,#{first} 60%)"
 
   defp halves(first, second), do: "linear-gradient(90deg,#{first} 50%,#{second} 50%)"
 

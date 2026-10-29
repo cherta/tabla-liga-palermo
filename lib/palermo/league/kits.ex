@@ -9,7 +9,7 @@ defmodule Palermo.League.Kits do
 
   alias Palermo.League.Club
 
-  @styles [:solid, :sleeves, :stripes, :hoops, :sash, :halves, :chevron]
+  @styles [:solid, :sleeves, :stripes, :hoops, :center_stripe, :sash, :halves, :chevron]
 
   @path Path.join(:code.priv_dir(:palermo), "data/club_kits.json")
   @external_resource @path
