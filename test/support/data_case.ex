@@ -24,6 +24,7 @@ defmodule Palermo.DataCase do
       import Ecto.Changeset
       import Ecto.Query
       import Palermo.DataCase
+      use Oban.Testing, repo: Palermo.Repo
     end
   end
 

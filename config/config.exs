@@ -7,10 +7,20 @@
 # General application configuration
 import Config
 
+config :palermo, ash_domains: [Palermo.League]
+
+# Catch up on boot when a division has not been fetched within the last hour.
+config :palermo, :scrape_on_boot, true
+
 config :palermo, Oban,
   engine: Oban.Engines.Basic,
   notifier: Oban.Notifiers.Postgres,
-  queues: [default: 10],
+  queues: [default: 10, scrape: 1],
+  # The league posts results the night of each matchday; hourly is plenty.
+  crontab: [
+    {"0 * * * *", Palermo.Ingest.ScrapeWorker, args: %{division: "serie-a"}},
+    {"0 * * * *", Palermo.Ingest.ScrapeWorker, args: %{division: "serie-b"}}
+  ],
   lifeline: [rescue_after: {2, :hours}],
   pruner: [max_age: {1, :day}],
   repo: Palermo.Repo

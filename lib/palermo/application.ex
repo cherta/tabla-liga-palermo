@@ -13,8 +13,7 @@ defmodule Palermo.Application do
       {Oban, Application.fetch_env!(:palermo, Oban)},
       {DNSCluster, query: Application.get_env(:palermo, :dns_cluster_query) || :ignore},
       {Phoenix.PubSub, name: Palermo.PubSub},
-      # Start a worker by calling: Palermo.Worker.start_link(arg)
-      # {Palermo.Worker, arg},
+      scrape_on_boot(),
       # Start to serve requests, typically the last entry
       PalermoWeb.Endpoint
     ]
@@ -22,7 +21,12 @@ defmodule Palermo.Application do
     # See https://elixir.hexdocs.pm/Supervisor.html
     # for other strategies and supported options
     opts = [strategy: :one_for_one, name: Palermo.Supervisor]
-    Supervisor.start_link(children, opts)
+    children |> Enum.reject(&is_nil/1) |> Supervisor.start_link(opts)
+  end
+
+  defp scrape_on_boot do
+    if Application.get_env(:palermo, :scrape_on_boot, false),
+      do: Supervisor.child_spec({Task, &Palermo.Ingest.enqueue_stale/0}, id: :scrape_on_boot)
   end
 
   # Tell Phoenix to update the endpoint configuration
