@@ -27,8 +27,15 @@ defmodule Palermo.Ingest.Document do
         {competition, Parser.merge_match_details(results[competition], details[competition])}
       end)
 
+    assemble(results, %{apertura: apertura, clausura: season.clausura, anual: season.anual})
+  end
+
+  @doc """
+  Builds the document from Apertura and Clausura results by category, and the
+  official tables per competition as `%{by_category: %{category => rows}, general: rows}`.
+  """
+  def assemble(results, standings) do
     results = Map.put(results, :anual, combine(results))
-    standings = %{apertura: apertura, clausura: season.clausura, anual: season.anual}
 
     %{
       general_tables: Map.new(@competitions, &{&1, standings[&1].general}),

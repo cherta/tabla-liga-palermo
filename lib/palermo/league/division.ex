@@ -21,6 +21,10 @@ defmodule Palermo.League.Division do
     update :record_check do
       accept [:checked_at, :changed_at, :source_hashes]
     end
+
+    update :record_standings_check do
+      accept [:standings_check]
+    end
   end
 
   attributes do
@@ -41,6 +45,10 @@ defmodule Palermo.League.Division do
       default: %{},
       allow_nil?: false,
       description: "SHA-256 of each source URL's body at the last import"
+
+    attribute :standings_check, :map,
+      public?: true,
+      description: "Differences between the official tables and tables computed from results"
 
     timestamps()
   end

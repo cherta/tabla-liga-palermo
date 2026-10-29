@@ -29,6 +29,7 @@ defmodule Palermo.Ingest do
           Palermo.Repo.transaction(fn ->
             keep_changed_sources(division, sources, hashes)
             import_document(division, document)
+            Oban.insert!(Palermo.Standings.CheckWorker.new(%{division: config.slug}))
             attrs = %{checked_at: now, changed_at: now, source_hashes: hashes}
             # No notifiers on Division; skip collecting notifications inside the transaction.
             Ash.update!(division, attrs, action: :record_check, return_notifications?: true)

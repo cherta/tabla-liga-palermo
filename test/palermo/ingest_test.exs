@@ -18,6 +18,7 @@ defmodule Palermo.IngestTest do
 
     assert {:ok, :changed} = Ingest.run(config)
     assert_receive {:official_updated, "serie-b"}
+    assert_enqueued worker: Palermo.Standings.CheckWorker, args: %{division: "serie-b"}
 
     document = expected_document(config)
     division = Palermo.League.get_division!("serie-b")
