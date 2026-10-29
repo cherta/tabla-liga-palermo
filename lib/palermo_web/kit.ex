@@ -47,8 +47,10 @@ defmodule PalermoWeb.Kit do
     do:
       "repeating-linear-gradient(135deg,#{first} 0 14px,color-mix(in srgb,#{first} 84%,#000) 14px 28px)"
 
-  # Equal bands of every colour, repeated: eight on a shirt, 26px on a card.
+  # Primary and secondary bands, repeated: eight on a shirt, 26px on a card.
+  # A third colour trims the collar instead.
   defp bands(angle, colors, unit) do
+    colors = Enum.take(colors, 2)
     width = if unit == "%", do: 100 / (4 * length(colors)), else: 26
 
     stops =

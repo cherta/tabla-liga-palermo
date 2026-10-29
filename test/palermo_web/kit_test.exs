@@ -16,6 +16,18 @@ defmodule PalermoWeb.KitTest do
              "linear-gradient(90deg,#c8102e 50%"
   end
 
+  test "stripes and hoops alternate two colours and put the third on the collar" do
+    style = Kit.shirt_style(%{style: :hoops, colors: ["#5aa9e6", "#d71920", "#111111"]})
+
+    assert style =~
+             "--kit-body:repeating-linear-gradient(180deg,#5aa9e6 0.0% 12.5%,#d71920 12.5% 25.0%)"
+
+    assert style =~ "--kit-trim:#111111"
+
+    refute Kit.card_style(%{style: :stripes, colors: ["#5aa9e6", "#d71920", "#111111"]}) =~
+             "#111111"
+  end
+
   test "the third colour trims the shirt, or the second when there are two" do
     assert Kit.shirt_style(%{style: :solid, colors: ["#c8102e", "#111111", "#d4a017"]}) =~
              "--kit-trim:#d4a017"
