@@ -169,24 +169,6 @@ defmodule PalermoWeb.DivisionLive do
             />
           </section>
 
-          <footer class="px-3 pt-6 text-[0.9rem] text-muted">
-            <p>Datos de las planillas oficiales de la liga.</p>
-            <ul class="mt-2 flex flex-wrap gap-x-4 gap-y-1.5 font-semibold text-navy">
-              <li>
-                <a href={@summary.sources.page} class="underline-offset-3 hover:underline">Página de la serie</a>
-              </li>
-              <li>
-                <a href={@summary.sources.results_pdf} class="underline-offset-3 hover:underline">Resultados (PDF)</a>
-              </li>
-              <li>
-                <a href={@summary.sources.apertura_pdf} class="underline-offset-3 hover:underline">Apertura (PDF)</a>
-              </li>
-              <li>
-                <a href={@summary.sources.season_pdf} class="underline-offset-3 hover:underline">Clausura y anual (PDF)</a>
-              </li>
-            </ul>
-          </footer>
-
           <.dock
             competition={@competition}
             competition_tabs={

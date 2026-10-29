@@ -23,8 +23,8 @@ defmodule Palermo.League.Board do
   def start_link(_opts), do: GenServer.start_link(__MODULE__, nil, name: __MODULE__)
 
   @doc """
-  The division's name, season, categories, default competition, update times
-  and source links. `nil` before the first import; raises for unknown slugs.
+  The division's name, season, categories, default competition and update
+  times. `nil` before the first import; raises for unknown slugs.
   """
   def summary(slug), do: read(slug, :summary)
 
@@ -101,7 +101,6 @@ defmodule Palermo.League.Board do
 
   defp division_slices(config, division) do
     document = Official.document(division)
-    pdfs = Sources.pdf_urls(config)
 
     summary = %{
       slug: config.slug,
@@ -110,13 +109,7 @@ defmodule Palermo.League.Board do
       checked_at: division.checked_at,
       changed_at: division.changed_at,
       categories: Enum.map(document.categories, & &1.name),
-      default_competition: current_competition(document),
-      sources: %{
-        page: config.page_url,
-        results_pdf: pdfs.results,
-        apertura_pdf: pdfs.apertura_standings,
-        season_pdf: pdfs.season_standings
-      }
+      default_competition: current_competition(document)
     }
 
     general =

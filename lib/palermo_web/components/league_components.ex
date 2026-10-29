@@ -186,12 +186,14 @@ defmodule PalermoWeb.LeagueComponents do
     ~H"""
     <div>
       <div
-        class="grid grid-cols-[2.25rem_minmax(0,1fr)_2.25rem_2.75rem_2.75rem] gap-x-1 border-b border-line px-3 pb-2 text-[0.8rem] font-semibold text-muted"
+        class="grid grid-cols-[1.75rem_minmax(0,1fr)_repeat(3,1.75rem)_2.25rem_2.1rem] gap-x-1 border-b border-line px-3 pb-2 text-[0.8rem] font-semibold text-muted"
         aria-hidden="true"
       >
         <span class="text-center">#</span>
         <span>Equipo</span>
         <span class="text-right">PJ</span>
+        <span class="text-right">GF</span>
+        <span class="text-right">GC</span>
         <span class="text-right">Dif</span>
         <span class="text-right">Pts</span>
       </div>
@@ -202,7 +204,7 @@ defmodule PalermoWeb.LeagueComponents do
         <li :for={{dom_id, entry} <- @rows} id={dom_id}>
           <.link
             patch={entry.path}
-            class="grid min-h-13 grid-cols-[2.25rem_minmax(0,1fr)_2.25rem_2.75rem_2.75rem] items-center gap-x-1 px-3 tabular-nums transition-colors hover:bg-cloud active:bg-celeste/25"
+            class="grid min-h-13 grid-cols-[1.75rem_minmax(0,1fr)_repeat(3,1.75rem)_2.25rem_2.1rem] items-center gap-x-1 px-3 text-[0.92rem] tabular-nums transition-colors hover:bg-cloud active:bg-celeste/25"
           >
             <span class="grid place-items-center">
               <span class={[
@@ -215,6 +217,12 @@ defmodule PalermoWeb.LeagueComponents do
             <span class="truncate text-[1.12rem] font-semibold stretch-narrow">{entry.row.team}</span>
             <span class="text-right text-muted">
               <span class="sr-only">jugados</span>{entry.row.played}
+            </span>
+            <span class="text-right text-muted">
+              <span class="sr-only">goles a favor</span>{entry.row.goals_for}
+            </span>
+            <span class="text-right text-muted">
+              <span class="sr-only">goles en contra</span>{entry.row.goals_against}
             </span>
             <span class="text-right text-muted">
               <span class="sr-only">diferencia</span>{Format.signed(entry.row.goal_difference)}
