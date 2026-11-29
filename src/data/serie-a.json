@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T11:00:21.138Z",
+  "updatedAt": "2026-11-29T11:00:23.290Z",
   "division": "Serie A",
   "source": {
     "pageUrl": "https://www.ligapalermo.org/serie-a-2026/",
@@ -196,6 +196,18 @@
     "clausura": [
       {
         "position": 1,
+        "team": "ENRIQUE LOPEZ",
+        "played": 100,
+        "won": 80,
+        "drawn": 4,
+        "lost": 16,
+        "goalsFor": 351,
+        "goalsAgainst": 110,
+        "points": 164,
+        "goalDifference": 241
+      },
+      {
+        "position": 2,
         "team": "LA RINCONADA",
         "played": 100,
         "won": 79,
@@ -207,28 +219,16 @@
         "goalDifference": 237
       },
       {
-        "position": 2,
-        "team": "ENRIQUE LOPEZ",
-        "played": 97,
-        "won": 77,
-        "drawn": 4,
-        "lost": 16,
-        "goalsFor": 339,
-        "goalsAgainst": 109,
-        "points": 158,
-        "goalDifference": 230
-      },
-      {
         "position": 3,
         "team": "LA ESCALINATA",
-        "played": 97,
-        "won": 53,
+        "played": 101,
+        "won": 56,
         "drawn": 17,
-        "lost": 27,
-        "goalsFor": 203,
-        "goalsAgainst": 120,
-        "points": 123,
-        "goalDifference": 83
+        "lost": 28,
+        "goalsFor": 209,
+        "goalsAgainst": 124,
+        "points": 129,
+        "goalDifference": 85
       },
       {
         "position": 4,
@@ -257,26 +257,26 @@
       {
         "position": 6,
         "team": "MIRADOR",
-        "played": 97,
+        "played": 100,
         "won": 38,
         "drawn": 25,
-        "lost": 34,
-        "goalsFor": 158,
-        "goalsAgainst": 145,
+        "lost": 37,
+        "goalsFor": 159,
+        "goalsAgainst": 157,
         "points": 100,
-        "goalDifference": 13
+        "goalDifference": 2
       },
       {
         "position": 7,
         "team": "EUSKAL ERRIA",
-        "played": 99,
+        "played": 100,
         "won": 33,
         "drawn": 19,
-        "lost": 47,
+        "lost": 48,
         "goalsFor": 174,
-        "goalsAgainst": 212,
+        "goalsAgainst": 215,
         "points": 87,
-        "goalDifference": -38
+        "goalDifference": -41
       },
       {
         "position": 8,
@@ -317,17 +317,29 @@
       {
         "position": 11,
         "team": "LA PICADA",
-        "played": 97,
-        "won": 33,
+        "played": 101,
+        "won": 34,
         "drawn": 10,
-        "lost": 54,
-        "goalsFor": 151,
-        "goalsAgainst": 210,
-        "points": 72,
-        "goalDifference": -59
+        "lost": 57,
+        "goalsFor": 155,
+        "goalsAgainst": 216,
+        "points": 74,
+        "goalDifference": -61
       },
       {
         "position": 12,
+        "team": "DON BOSCO",
+        "played": 100,
+        "won": 25,
+        "drawn": 18,
+        "lost": 57,
+        "goalsFor": 122,
+        "goalsAgainst": 228,
+        "points": 68,
+        "goalDifference": -106
+      },
+      {
+        "position": 13,
         "team": "POCO SITIO",
         "played": 100,
         "won": 26,
@@ -337,18 +349,6 @@
         "goalsAgainst": 295,
         "points": 67,
         "goalDifference": -182
-      },
-      {
-        "position": 13,
-        "team": "DON BOSCO",
-        "played": 99,
-        "won": 24,
-        "drawn": 18,
-        "lost": 57,
-        "goalsFor": 119,
-        "goalsAgainst": 228,
-        "points": 66,
-        "goalDifference": -109
       },
       {
         "position": 14,
@@ -379,26 +379,26 @@
       {
         "position": 2,
         "team": "ENRIQUE LOPEZ",
-        "played": 201,
-        "won": 147,
+        "played": 204,
+        "won": 150,
         "drawn": 20,
         "lost": 34,
-        "goalsFor": 696,
-        "goalsAgainst": 241,
-        "points": 312,
-        "goalDifference": 455
+        "goalsFor": 708,
+        "goalsAgainst": 242,
+        "points": 318,
+        "goalDifference": 466
       },
       {
         "position": 3,
         "team": "LA ESCALINATA",
-        "played": 201,
-        "won": 107,
+        "played": 205,
+        "won": 110,
         "drawn": 38,
-        "lost": 56,
-        "goalsFor": 434,
-        "goalsAgainst": 258,
-        "points": 251,
-        "goalDifference": 176
+        "lost": 57,
+        "goalsFor": 440,
+        "goalsAgainst": 262,
+        "points": 257,
+        "goalDifference": 178
       },
       {
         "position": 4,
@@ -427,14 +427,14 @@
       {
         "position": 6,
         "team": "MIRADOR",
-        "played": 201,
+        "played": 204,
         "won": 78,
         "drawn": 44,
-        "lost": 79,
-        "goalsFor": 318,
-        "goalsAgainst": 344,
+        "lost": 82,
+        "goalsFor": 319,
+        "goalsAgainst": 356,
         "points": 197,
-        "goalDifference": -26
+        "goalDifference": -37
       },
       {
         "position": 7,
@@ -451,14 +451,14 @@
       {
         "position": 8,
         "team": "EUSKAL ERRIA",
-        "played": 203,
+        "played": 204,
         "won": 70,
         "drawn": 34,
-        "lost": 99,
+        "lost": 100,
         "goalsFor": 356,
-        "goalsAgainst": 450,
+        "goalsAgainst": 453,
         "points": 176,
-        "goalDifference": -94
+        "goalDifference": -97
       },
       {
         "position": 9,
@@ -486,6 +486,30 @@
       },
       {
         "position": 11,
+        "team": "LA PICADA",
+        "played": 205,
+        "won": 62,
+        "drawn": 32,
+        "lost": 111,
+        "goalsFor": 310,
+        "goalsAgainst": 477,
+        "points": 152,
+        "goalDifference": -167
+      },
+      {
+        "position": 12,
+        "team": "DON BOSCO",
+        "played": 204,
+        "won": 60,
+        "drawn": 32,
+        "lost": 112,
+        "goalsFor": 259,
+        "goalsAgainst": 460,
+        "points": 151,
+        "goalDifference": -201
+      },
+      {
+        "position": 13,
         "team": "RAYO ROJO",
         "played": 204,
         "won": 59,
@@ -495,30 +519,6 @@
         "goalsAgainst": 454,
         "points": 151,
         "goalDifference": -202
-      },
-      {
-        "position": 12,
-        "team": "LA PICADA",
-        "played": 201,
-        "won": 61,
-        "drawn": 32,
-        "lost": 108,
-        "goalsFor": 306,
-        "goalsAgainst": 471,
-        "points": 150,
-        "goalDifference": -165
-      },
-      {
-        "position": 13,
-        "team": "DON BOSCO",
-        "played": 203,
-        "won": 59,
-        "drawn": 32,
-        "lost": 112,
-        "goalsFor": 256,
-        "goalsAgainst": 460,
-        "points": 149,
-        "goalDifference": -204
       },
       {
         "position": 14,
@@ -4416,6 +4416,18 @@
             },
             {
               "position": 3,
+              "team": "LA ESCALINATA",
+              "played": 13,
+              "won": 11,
+              "drawn": 0,
+              "lost": 2,
+              "goalsFor": 44,
+              "goalsAgainst": 11,
+              "points": 22,
+              "goalDifference": 33
+            },
+            {
+              "position": 4,
               "team": "UNION VECINAL",
               "played": 13,
               "won": 10,
@@ -4427,28 +4439,16 @@
               "goalDifference": 26
             },
             {
-              "position": 4,
-              "team": "LA ESCALINATA",
-              "played": 12,
-              "won": 10,
-              "drawn": 0,
-              "lost": 2,
-              "goalsFor": 42,
-              "goalsAgainst": 10,
-              "points": 20,
-              "goalDifference": 32
-            },
-            {
               "position": 5,
               "team": "LA PICADA",
-              "played": 12,
+              "played": 13,
               "won": 8,
               "drawn": 0,
-              "lost": 4,
-              "goalsFor": 42,
-              "goalsAgainst": 15,
+              "lost": 5,
+              "goalsFor": 43,
+              "goalsAgainst": 17,
               "points": 15,
-              "goalDifference": 27
+              "goalDifference": 26
             },
             {
               "position": 6,
@@ -5164,6 +5164,13 @@
             },
             {
               "round": "13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 0,
@@ -5186,10 +5193,6 @@
           ],
           "nextGames": [
             {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
-            {
               "home": "MAESO",
               "away": "URUNDAY"
             }
@@ -5199,6 +5202,18 @@
           "standings": [
             {
               "position": 1,
+              "team": "LA ESCALINATA",
+              "played": 26,
+              "won": 22,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 91,
+              "goalsAgainst": 19,
+              "points": 45,
+              "goalDifference": 72
+            },
+            {
+              "position": 2,
               "team": "LA RINCONADA",
               "played": 26,
               "won": 21,
@@ -5210,7 +5225,7 @@
               "goalDifference": 65
             },
             {
-              "position": 2,
+              "position": 3,
               "team": "ENRIQUE LOPEZ",
               "played": 26,
               "won": 21,
@@ -5220,18 +5235,6 @@
               "goalsAgainst": 33,
               "points": 43,
               "goalDifference": 75
-            },
-            {
-              "position": 3,
-              "team": "LA ESCALINATA",
-              "played": 25,
-              "won": 21,
-              "drawn": 1,
-              "lost": 3,
-              "goalsFor": 89,
-              "goalsAgainst": 18,
-              "points": 43,
-              "goalDifference": 71
             },
             {
               "position": 4,
@@ -5260,14 +5263,14 @@
             {
               "position": 6,
               "team": "LA PICADA",
-              "played": 25,
+              "played": 26,
               "won": 15,
               "drawn": 2,
-              "lost": 8,
-              "goalsFor": 68,
-              "goalsAgainst": 31,
+              "lost": 9,
+              "goalsFor": 69,
+              "goalsAgainst": 33,
               "points": 31,
-              "goalDifference": 37
+              "goalDifference": 36
             },
             {
               "position": 7,
@@ -6608,6 +6611,13 @@
             },
             {
               "round": "Clausura · 13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 0,
@@ -6629,10 +6639,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
             {
               "home": "MAESO",
               "away": "URUNDAY"
@@ -7461,14 +7467,14 @@
             {
               "position": 1,
               "team": "ENRIQUE LOPEZ",
-              "played": 12,
-              "won": 12,
+              "played": 13,
+              "won": 13,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 56,
+              "goalsFor": 58,
               "goalsAgainst": 6,
-              "points": 24,
-              "goalDifference": 50
+              "points": 26,
+              "goalDifference": 52
             },
             {
               "position": 2,
@@ -7509,38 +7515,38 @@
             {
               "position": 5,
               "team": "MIRADOR",
-              "played": 12,
+              "played": 13,
               "won": 6,
               "drawn": 2,
-              "lost": 4,
+              "lost": 5,
               "goalsFor": 17,
-              "goalsAgainst": 15,
+              "goalsAgainst": 17,
               "points": 13,
-              "goalDifference": 2
+              "goalDifference": 0
             },
             {
               "position": 6,
-              "team": "LA ESCALINATA",
-              "played": 12,
-              "won": 3,
-              "drawn": 6,
-              "lost": 3,
-              "goalsFor": 12,
-              "goalsAgainst": 17,
-              "points": 12,
-              "goalDifference": -5
+              "team": "LA PICADA",
+              "played": 13,
+              "won": 6,
+              "drawn": 1,
+              "lost": 6,
+              "goalsFor": 26,
+              "goalsAgainst": 27,
+              "points": 13,
+              "goalDifference": -1
             },
             {
               "position": 7,
-              "team": "LA PICADA",
-              "played": 12,
-              "won": 5,
-              "drawn": 1,
-              "lost": 6,
-              "goalsFor": 24,
-              "goalsAgainst": 26,
-              "points": 11,
-              "goalDifference": -2
+              "team": "LA ESCALINATA",
+              "played": 13,
+              "won": 3,
+              "drawn": 6,
+              "lost": 4,
+              "goalsFor": 13,
+              "goalsAgainst": 19,
+              "points": 12,
+              "goalDifference": -6
             },
             {
               "position": 8,
@@ -7580,6 +7586,18 @@
             },
             {
               "position": 11,
+              "team": "DON BOSCO",
+              "played": 13,
+              "won": 2,
+              "drawn": 4,
+              "lost": 7,
+              "goalsFor": 12,
+              "goalsAgainst": 24,
+              "points": 8,
+              "goalDifference": -12
+            },
+            {
+              "position": 12,
               "team": "EST. DEL SUR",
               "played": 13,
               "won": 3,
@@ -7591,19 +7609,19 @@
               "goalDifference": -14
             },
             {
-              "position": 12,
+              "position": 13,
               "team": "EUSKAL ERRIA",
-              "played": 12,
+              "played": 13,
               "won": 2,
               "drawn": 3,
-              "lost": 7,
+              "lost": 8,
               "goalsFor": 15,
-              "goalsAgainst": 28,
+              "goalsAgainst": 31,
               "points": 7,
-              "goalDifference": -13
+              "goalDifference": -16
             },
             {
-              "position": 13,
+              "position": 14,
               "team": "RAYO ROJO",
               "played": 13,
               "won": 3,
@@ -7613,18 +7631,6 @@
               "goalsAgainst": 26,
               "points": 7,
               "goalDifference": -16
-            },
-            {
-              "position": 14,
-              "team": "DON BOSCO",
-              "played": 12,
-              "won": 1,
-              "drawn": 4,
-              "lost": 7,
-              "goalsFor": 9,
-              "goalsAgainst": 24,
-              "points": 6,
-              "goalDifference": -15
             }
           ],
           "results": [
@@ -8225,6 +8231,27 @@
             },
             {
               "round": "13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 2,
+              "awayGoals": 0
+            },
+            {
+              "round": "13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 2,
+              "awayGoals": 1
+            },
+            {
+              "round": "13ª fecha",
+              "home": "EUSKAL ERRIA",
+              "away": "DON BOSCO",
+              "homeGoals": 0,
+              "awayGoals": 3
+            },
+            {
+              "round": "13ª fecha",
               "home": "UNION VECINAL",
               "away": "LA RINCONADA",
               "homeGoals": 1,
@@ -8240,18 +8267,6 @@
           ],
           "nextGames": [
             {
-              "home": "DON BOSCO",
-              "away": "EUSKAL ERRIA"
-            },
-            {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
-            {
               "home": "MAESO",
               "away": "URUNDAY"
             }
@@ -8262,14 +8277,14 @@
             {
               "position": 1,
               "team": "ENRIQUE LOPEZ",
-              "played": 25,
-              "won": 25,
+              "played": 26,
+              "won": 26,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 110,
+              "goalsFor": 112,
               "goalsAgainst": 11,
-              "points": 49,
-              "goalDifference": 99
+              "points": 51,
+              "goalDifference": 101
             },
             {
               "position": 2,
@@ -8309,39 +8324,39 @@
             },
             {
               "position": 5,
-              "team": "MIRADOR",
-              "played": 25,
+              "team": "LA PICADA",
+              "played": 26,
               "won": 11,
-              "drawn": 3,
-              "lost": 11,
-              "goalsFor": 36,
-              "goalsAgainst": 42,
-              "points": 23,
-              "goalDifference": -6
+              "drawn": 2,
+              "lost": 13,
+              "goalsFor": 49,
+              "goalsAgainst": 61,
+              "points": 24,
+              "goalDifference": -12
             },
             {
               "position": 6,
-              "team": "LA ESCALINATA",
-              "played": 25,
-              "won": 6,
-              "drawn": 11,
-              "lost": 8,
-              "goalsFor": 26,
-              "goalsAgainst": 40,
+              "team": "MIRADOR",
+              "played": 26,
+              "won": 11,
+              "drawn": 3,
+              "lost": 12,
+              "goalsFor": 36,
+              "goalsAgainst": 44,
               "points": 23,
-              "goalDifference": -14
+              "goalDifference": -8
             },
             {
               "position": 7,
-              "team": "LA PICADA",
-              "played": 25,
-              "won": 10,
-              "drawn": 2,
-              "lost": 13,
-              "goalsFor": 47,
-              "goalsAgainst": 60,
-              "points": 22,
-              "goalDifference": -13
+              "team": "LA ESCALINATA",
+              "played": 26,
+              "won": 6,
+              "drawn": 11,
+              "lost": 9,
+              "goalsFor": 27,
+              "goalsAgainst": 42,
+              "points": 23,
+              "goalDifference": -15
             },
             {
               "position": 8,
@@ -8394,14 +8409,14 @@
             {
               "position": 12,
               "team": "EUSKAL ERRIA",
-              "played": 25,
+              "played": 26,
               "won": 7,
               "drawn": 5,
-              "lost": 13,
+              "lost": 14,
               "goalsFor": 36,
-              "goalsAgainst": 55,
+              "goalsAgainst": 58,
               "points": 19,
-              "goalDifference": -19
+              "goalDifference": -22
             },
             {
               "position": 13,
@@ -8418,14 +8433,14 @@
             {
               "position": 14,
               "team": "DON BOSCO",
-              "played": 25,
-              "won": 4,
+              "played": 26,
+              "won": 5,
               "drawn": 5,
               "lost": 16,
-              "goalsFor": 25,
+              "goalsFor": 28,
               "goalsAgainst": 54,
-              "points": 13,
-              "goalDifference": -29
+              "points": 15,
+              "goalDifference": -26
             }
           ],
           "results": [
@@ -9663,6 +9678,27 @@
             },
             {
               "round": "Clausura · 13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 2,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 2,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 13ª fecha",
+              "home": "EUSKAL ERRIA",
+              "away": "DON BOSCO",
+              "homeGoals": 0,
+              "awayGoals": 3
+            },
+            {
+              "round": "Clausura · 13ª fecha",
               "home": "UNION VECINAL",
               "away": "LA RINCONADA",
               "homeGoals": 1,
@@ -9677,18 +9713,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "DON BOSCO",
-              "away": "EUSKAL ERRIA"
-            },
-            {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
             {
               "home": "MAESO",
               "away": "URUNDAY"
@@ -10528,6 +10552,18 @@
             },
             {
               "position": 2,
+              "team": "ENRIQUE LOPEZ",
+              "played": 13,
+              "won": 10,
+              "drawn": 2,
+              "lost": 1,
+              "goalsFor": 44,
+              "goalsAgainst": 17,
+              "points": 22,
+              "goalDifference": 27
+            },
+            {
+              "position": 3,
               "team": "URUNDAY",
               "played": 12,
               "won": 9,
@@ -10537,18 +10573,6 @@
               "goalsAgainst": 5,
               "points": 21,
               "goalDifference": 31
-            },
-            {
-              "position": 3,
-              "team": "ENRIQUE LOPEZ",
-              "played": 12,
-              "won": 9,
-              "drawn": 2,
-              "lost": 1,
-              "goalsFor": 42,
-              "goalsAgainst": 16,
-              "points": 20,
-              "goalDifference": 26
             },
             {
               "position": 4,
@@ -10577,26 +10601,26 @@
             {
               "position": 6,
               "team": "MIRADOR",
-              "played": 12,
+              "played": 13,
               "won": 7,
               "drawn": 3,
-              "lost": 2,
-              "goalsFor": 19,
-              "goalsAgainst": 10,
+              "lost": 3,
+              "goalsFor": 20,
+              "goalsAgainst": 12,
               "points": 17,
-              "goalDifference": 9
+              "goalDifference": 8
             },
             {
               "position": 7,
               "team": "LA ESCALINATA",
-              "played": 12,
-              "won": 6,
+              "played": 13,
+              "won": 7,
               "drawn": 1,
               "lost": 5,
-              "goalsFor": 18,
+              "goalsFor": 19,
               "goalsAgainst": 20,
-              "points": 13,
-              "goalDifference": -2
+              "points": 15,
+              "goalDifference": -1
             },
             {
               "position": 8,
@@ -10637,14 +10661,14 @@
             {
               "position": 11,
               "team": "LA PICADA",
-              "played": 12,
+              "played": 13,
               "won": 2,
               "drawn": 2,
-              "lost": 8,
+              "lost": 9,
               "goalsFor": 10,
-              "goalsAgainst": 27,
+              "goalsAgainst": 28,
               "points": 6,
-              "goalDifference": -17
+              "goalDifference": -18
             },
             {
               "position": 12,
@@ -11281,6 +11305,20 @@
             },
             {
               "round": "13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 2,
+              "awayGoals": 1
+            },
+            {
+              "round": "13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 0,
+              "awayGoals": 1
+            },
+            {
+              "round": "13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 9,
@@ -11303,14 +11341,6 @@
           ],
           "nextGames": [
             {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
-            {
               "home": "MAESO",
               "away": "URUNDAY"
             }
@@ -11332,6 +11362,18 @@
             },
             {
               "position": 2,
+              "team": "ENRIQUE LOPEZ",
+              "played": 26,
+              "won": 20,
+              "drawn": 5,
+              "lost": 1,
+              "goalsFor": 99,
+              "goalsAgainst": 30,
+              "points": 45,
+              "goalDifference": 69
+            },
+            {
+              "position": 3,
               "team": "URUNDAY",
               "played": 25,
               "won": 19,
@@ -11343,28 +11385,16 @@
               "goalDifference": 87
             },
             {
-              "position": 3,
-              "team": "ENRIQUE LOPEZ",
-              "played": 25,
-              "won": 19,
-              "drawn": 5,
-              "lost": 1,
-              "goalsFor": 97,
-              "goalsAgainst": 29,
-              "points": 43,
-              "goalDifference": 68
-            },
-            {
               "position": 4,
               "team": "MIRADOR",
-              "played": 25,
+              "played": 26,
               "won": 14,
               "drawn": 6,
-              "lost": 5,
-              "goalsFor": 43,
-              "goalsAgainst": 31,
+              "lost": 6,
+              "goalsFor": 44,
+              "goalsAgainst": 33,
               "points": 34,
-              "goalDifference": 12
+              "goalDifference": 11
             },
             {
               "position": 5,
@@ -11393,14 +11423,14 @@
             {
               "position": 7,
               "team": "LA ESCALINATA",
-              "played": 25,
-              "won": 10,
+              "played": 26,
+              "won": 11,
               "drawn": 4,
               "lost": 11,
-              "goalsFor": 38,
+              "goalsFor": 39,
               "goalsAgainst": 47,
-              "points": 24,
-              "goalDifference": -9
+              "points": 26,
+              "goalDifference": -8
             },
             {
               "position": 8,
@@ -11441,14 +11471,14 @@
             {
               "position": 11,
               "team": "LA PICADA",
-              "played": 25,
+              "played": 26,
               "won": 4,
               "drawn": 5,
-              "lost": 16,
+              "lost": 17,
               "goalsFor": 31,
-              "goalsAgainst": 63,
+              "goalsAgainst": 64,
               "points": 13,
-              "goalDifference": -32
+              "goalDifference": -33
             },
             {
               "position": 12,
@@ -12722,6 +12752,20 @@
             },
             {
               "round": "Clausura · 13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 2,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 0,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 9,
@@ -12743,14 +12787,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
             {
               "home": "MAESO",
               "away": "URUNDAY"
@@ -13574,14 +13610,14 @@
             {
               "position": 1,
               "team": "ENRIQUE LOPEZ",
-              "played": 12,
-              "won": 12,
+              "played": 13,
+              "won": 13,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 43,
+              "goalsFor": 51,
               "goalsAgainst": 7,
-              "points": 24,
-              "goalDifference": 36
+              "points": 26,
+              "goalDifference": 44
             },
             {
               "position": 2,
@@ -13622,14 +13658,14 @@
             {
               "position": 5,
               "team": "LA PICADA",
-              "played": 12,
+              "played": 13,
               "won": 6,
               "drawn": 3,
-              "lost": 3,
-              "goalsFor": 16,
-              "goalsAgainst": 18,
+              "lost": 4,
+              "goalsFor": 17,
+              "goalsAgainst": 20,
               "points": 14,
-              "goalDifference": -2
+              "goalDifference": -3
             },
             {
               "position": 6,
@@ -13658,26 +13694,26 @@
             {
               "position": 8,
               "team": "MIRADOR",
-              "played": 12,
+              "played": 13,
               "won": 3,
               "drawn": 5,
-              "lost": 4,
+              "lost": 5,
               "goalsFor": 14,
-              "goalsAgainst": 16,
+              "goalsAgainst": 24,
               "points": 11,
-              "goalDifference": -2
+              "goalDifference": -10
             },
             {
               "position": 9,
               "team": "LA ESCALINATA",
-              "played": 12,
-              "won": 2,
+              "played": 13,
+              "won": 3,
               "drawn": 4,
               "lost": 6,
-              "goalsFor": 6,
-              "goalsAgainst": 17,
-              "points": 8,
-              "goalDifference": -11
+              "goalsFor": 8,
+              "goalsAgainst": 18,
+              "points": 10,
+              "goalDifference": -10
             },
             {
               "position": 10,
@@ -14338,6 +14374,20 @@
             },
             {
               "round": "13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 0,
@@ -14360,14 +14410,6 @@
           ],
           "nextGames": [
             {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
-            {
               "home": "MAESO",
               "away": "URUNDAY"
             }
@@ -14378,14 +14420,14 @@
             {
               "position": 1,
               "team": "ENRIQUE LOPEZ",
-              "played": 25,
-              "won": 25,
+              "played": 26,
+              "won": 26,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 97,
+              "goalsFor": 105,
               "goalsAgainst": 15,
-              "points": 50,
-              "goalDifference": 82
+              "points": 52,
+              "goalDifference": 90
             },
             {
               "position": 2,
@@ -14438,14 +14480,14 @@
             {
               "position": 6,
               "team": "LA PICADA",
-              "played": 25,
+              "played": 26,
               "won": 12,
               "drawn": 5,
-              "lost": 8,
-              "goalsFor": 35,
-              "goalsAgainst": 37,
+              "lost": 9,
+              "goalsFor": 36,
+              "goalsAgainst": 39,
               "points": 28,
-              "goalDifference": -2
+              "goalDifference": -3
             },
             {
               "position": 7,
@@ -14462,14 +14504,14 @@
             {
               "position": 8,
               "team": "LA ESCALINATA",
-              "played": 25,
-              "won": 7,
+              "played": 26,
+              "won": 8,
               "drawn": 5,
               "lost": 13,
-              "goalsFor": 18,
-              "goalsAgainst": 33,
-              "points": 18,
-              "goalDifference": -15
+              "goalsFor": 20,
+              "goalsAgainst": 34,
+              "points": 20,
+              "goalDifference": -14
             },
             {
               "position": 9,
@@ -14486,14 +14528,14 @@
             {
               "position": 10,
               "team": "MIRADOR",
-              "played": 25,
+              "played": 26,
               "won": 4,
               "drawn": 8,
-              "lost": 13,
+              "lost": 14,
               "goalsFor": 21,
-              "goalsAgainst": 43,
+              "goalsAgainst": 51,
               "points": 16,
-              "goalDifference": -22
+              "goalDifference": -30
             },
             {
               "position": 11,
@@ -15765,6 +15807,20 @@
             },
             {
               "round": "Clausura · 13ª fecha",
+              "home": "ENRIQUE LOPEZ",
+              "away": "MIRADOR",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 13ª fecha",
+              "home": "LA PICADA",
+              "away": "LA ESCALINATA",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 13ª fecha",
               "home": "EUSKAL ERRIA",
               "away": "DON BOSCO",
               "homeGoals": 0,
@@ -15786,14 +15842,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "ENRIQUE LOPEZ",
-              "away": "MIRADOR"
-            },
-            {
-              "home": "LA ESCALINATA",
-              "away": "LA PICADA"
-            },
             {
               "home": "MAESO",
               "away": "URUNDAY"
