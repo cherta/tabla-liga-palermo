@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T11:00:25.337Z",
+  "updatedAt": "2026-12-01T11:00:17.561Z",
   "division": "Serie B",
   "source": {
     "pageUrl": "https://www.ligapalermo.org/serie-b-2026/",
@@ -210,99 +210,99 @@
     "clausura": [
       {
         "position": 1,
-        "team": "EXPLORADORES",
-        "played": 108,
-        "won": 74,
-        "drawn": 12,
-        "lost": 22,
-        "goalsFor": 328,
-        "goalsAgainst": 114,
-        "points": 160,
-        "goalDifference": 214
+        "team": "DEP.ORIENTAL",
+        "played": 112,
+        "won": 78,
+        "drawn": 14,
+        "lost": 20,
+        "goalsFor": 333,
+        "goalsAgainst": 101,
+        "points": 165,
+        "goalDifference": 232
       },
       {
         "position": 2,
-        "team": "STOCKOLMO",
-        "played": 108,
-        "won": 74,
-        "drawn": 14,
-        "lost": 20,
-        "goalsFor": 264,
-        "goalsAgainst": 103,
-        "points": 160,
-        "goalDifference": 161
+        "team": "EXPLORADORES",
+        "played": 112,
+        "won": 76,
+        "drawn": 13,
+        "lost": 23,
+        "goalsFor": 337,
+        "goalsAgainst": 123,
+        "points": 165,
+        "goalDifference": 214
       },
       {
         "position": 3,
-        "team": "DEP.ORIENTAL",
-        "played": 108,
-        "won": 74,
+        "team": "STOCKOLMO",
+        "played": 112,
+        "won": 75,
         "drawn": 14,
-        "lost": 20,
-        "goalsFor": 317,
-        "goalsAgainst": 99,
-        "points": 157,
-        "goalDifference": 218
+        "lost": 23,
+        "goalsFor": 274,
+        "goalsAgainst": 117,
+        "points": 162,
+        "goalDifference": 157
       },
       {
         "position": 4,
         "team": "TERREMOTO",
-        "played": 108,
-        "won": 69,
-        "drawn": 14,
-        "lost": 25,
-        "goalsFor": 293,
-        "goalsAgainst": 118,
-        "points": 152,
+        "played": 112,
+        "won": 70,
+        "drawn": 15,
+        "lost": 27,
+        "goalsFor": 302,
+        "goalsAgainst": 127,
+        "points": 155,
         "goalDifference": 175
       },
       {
         "position": 5,
-        "team": "URUGUAY BUCEO",
-        "played": 109,
-        "won": 58,
-        "drawn": 15,
+        "team": "DRYCO",
+        "played": 112,
+        "won": 60,
+        "drawn": 16,
         "lost": 36,
-        "goalsFor": 242,
-        "goalsAgainst": 150,
-        "points": 131,
-        "goalDifference": 92
+        "goalsFor": 260,
+        "goalsAgainst": 197,
+        "points": 136,
+        "goalDifference": 63
       },
       {
         "position": 6,
-        "team": "ALAS ROJAS",
-        "played": 108,
-        "won": 57,
-        "drawn": 9,
-        "lost": 42,
-        "goalsFor": 259,
-        "goalsAgainst": 185,
-        "points": 123,
-        "goalDifference": 74
+        "team": "URUGUAY BUCEO",
+        "played": 112,
+        "won": 60,
+        "drawn": 15,
+        "lost": 37,
+        "goalsFor": 246,
+        "goalsAgainst": 151,
+        "points": 135,
+        "goalDifference": 95
       },
       {
         "position": 7,
-        "team": "DRYCO",
-        "played": 104,
-        "won": 53,
-        "drawn": 15,
-        "lost": 36,
-        "goalsFor": 237,
-        "goalsAgainst": 192,
-        "points": 121,
-        "goalDifference": 45
+        "team": "ALAS ROJAS",
+        "played": 112,
+        "won": 60,
+        "drawn": 9,
+        "lost": 43,
+        "goalsFor": 273,
+        "goalsAgainst": 195,
+        "points": 129,
+        "goalDifference": 78
       },
       {
         "position": 8,
         "team": "NUEVA PALMIRA",
-        "played": 105,
-        "won": 42,
+        "played": 108,
+        "won": 44,
         "drawn": 16,
-        "lost": 47,
-        "goalsFor": 174,
-        "goalsAgainst": 222,
-        "points": 99,
-        "goalDifference": -48
+        "lost": 48,
+        "goalsFor": 183,
+        "goalsAgainst": 228,
+        "points": 103,
+        "goalDifference": -45
       },
       {
         "position": 9,
@@ -319,163 +319,175 @@
       {
         "position": 10,
         "team": "INTERMEZZO",
-        "played": 102,
-        "won": 41,
+        "played": 106,
+        "won": 43,
         "drawn": 9,
-        "lost": 52,
-        "goalsFor": 209,
-        "goalsAgainst": 206,
-        "points": 92,
-        "goalDifference": 3
+        "lost": 54,
+        "goalsFor": 214,
+        "goalsAgainst": 210,
+        "points": 96,
+        "goalDifference": 4
       },
       {
         "position": 11,
         "team": "R.DEL REDUCTO",
-        "played": 106,
-        "won": 38,
+        "played": 110,
+        "won": 40,
         "drawn": 13,
-        "lost": 55,
-        "goalsFor": 154,
-        "goalsAgainst": 261,
-        "points": 89,
-        "goalDifference": -107
+        "lost": 57,
+        "goalsFor": 158,
+        "goalsAgainst": 266,
+        "points": 93,
+        "goalDifference": -108
       },
       {
         "position": 12,
         "team": "AEBU",
-        "played": 99,
-        "won": 38,
+        "played": 102,
+        "won": 39,
         "drawn": 9,
-        "lost": 52,
-        "goalsFor": 126,
-        "goalsAgainst": 189,
-        "points": 84,
-        "goalDifference": -63
+        "lost": 54,
+        "goalsFor": 127,
+        "goalsAgainst": 193,
+        "points": 86,
+        "goalDifference": -66
       },
       {
         "position": 13,
         "team": "SUR2000",
-        "played": 101,
+        "played": 105,
         "won": 21,
         "drawn": 12,
-        "lost": 68,
-        "goalsFor": 118,
-        "goalsAgainst": 258,
+        "lost": 72,
+        "goalsFor": 120,
+        "goalsAgainst": 274,
         "points": 54,
-        "goalDifference": -140
+        "goalDifference": -154
       },
       {
         "position": 14,
         "team": "NUEVO AMERICA",
-        "played": 95,
-        "won": 12,
+        "played": 98,
+        "won": 13,
         "drawn": 8,
-        "lost": 75,
-        "goalsFor": 56,
-        "goalsAgainst": 307,
-        "points": 32,
-        "goalDifference": -251
+        "lost": 77,
+        "goalsFor": 62,
+        "goalsAgainst": 316,
+        "points": 34,
+        "goalDifference": -254
       },
       {
         "position": 15,
         "team": "NVO. AMANECER",
-        "played": 97,
+        "played": 105,
         "won": 2,
-        "drawn": 3,
-        "lost": 92,
-        "goalsFor": 22,
-        "goalsAgainst": 323,
-        "points": 6,
-        "goalDifference": -301
+        "drawn": 4,
+        "lost": 99,
+        "goalsFor": 27,
+        "goalsAgainst": 346,
+        "points": 7,
+        "goalDifference": -319
       }
     ],
     "anual": [
       {
         "position": 1,
         "team": "EXPLORADORES",
-        "played": 220,
-        "won": 159,
-        "drawn": 19,
-        "lost": 42,
-        "goalsFor": 656,
-        "goalsAgainst": 222,
-        "points": 337,
+        "played": 224,
+        "won": 161,
+        "drawn": 20,
+        "lost": 43,
+        "goalsFor": 665,
+        "goalsAgainst": 231,
+        "points": 342,
         "goalDifference": 434
       },
       {
         "position": 2,
-        "team": "STOCKOLMO",
-        "played": 220,
-        "won": 150,
-        "drawn": 24,
-        "lost": 46,
-        "goalsFor": 564,
-        "goalsAgainst": 205,
-        "points": 321,
-        "goalDifference": 359
+        "team": "DEP.ORIENTAL",
+        "played": 224,
+        "won": 160,
+        "drawn": 28,
+        "lost": 36,
+        "goalsFor": 643,
+        "goalsAgainst": 191,
+        "points": 323,
+        "goalDifference": 452
       },
       {
         "position": 3,
-        "team": "DEP.ORIENTAL",
-        "played": 220,
-        "won": 156,
-        "drawn": 28,
-        "lost": 36,
-        "goalsFor": 627,
-        "goalsAgainst": 189,
-        "points": 315,
-        "goalDifference": 438
+        "team": "STOCKOLMO",
+        "played": 224,
+        "won": 151,
+        "drawn": 24,
+        "lost": 49,
+        "goalsFor": 574,
+        "goalsAgainst": 219,
+        "points": 323,
+        "goalDifference": 355
       },
       {
         "position": 4,
         "team": "TERREMOTO",
-        "played": 220,
-        "won": 137,
-        "drawn": 31,
-        "lost": 52,
-        "goalsFor": 601,
-        "goalsAgainst": 239,
-        "points": 305,
+        "played": 224,
+        "won": 138,
+        "drawn": 32,
+        "lost": 54,
+        "goalsFor": 610,
+        "goalsAgainst": 248,
+        "points": 308,
         "goalDifference": 362
       },
       {
         "position": 5,
         "team": "ALAS ROJAS",
-        "played": 220,
-        "won": 127,
+        "played": 224,
+        "won": 130,
         "drawn": 22,
-        "lost": 71,
-        "goalsFor": 531,
-        "goalsAgainst": 315,
-        "points": 276,
-        "goalDifference": 216
+        "lost": 72,
+        "goalsFor": 545,
+        "goalsAgainst": 325,
+        "points": 282,
+        "goalDifference": 220
       },
       {
         "position": 6,
-        "team": "URUGUAY BUCEO",
-        "played": 221,
-        "won": 117,
-        "drawn": 27,
-        "lost": 77,
-        "goalsFor": 479,
-        "goalsAgainst": 335,
-        "points": 260,
-        "goalDifference": 144
+        "team": "DRYCO",
+        "played": 224,
+        "won": 120,
+        "drawn": 32,
+        "lost": 72,
+        "goalsFor": 511,
+        "goalsAgainst": 379,
+        "points": 272,
+        "goalDifference": 132
       },
       {
         "position": 7,
-        "team": "DRYCO",
-        "played": 216,
-        "won": 113,
-        "drawn": 31,
-        "lost": 72,
-        "goalsFor": 488,
-        "goalsAgainst": 374,
-        "points": 257,
-        "goalDifference": 114
+        "team": "URUGUAY BUCEO",
+        "played": 224,
+        "won": 119,
+        "drawn": 27,
+        "lost": 78,
+        "goalsFor": 483,
+        "goalsAgainst": 336,
+        "points": 264,
+        "goalDifference": 147
       },
       {
         "position": 8,
+        "team": "NUEVA PALMIRA",
+        "played": 216,
+        "won": 86,
+        "drawn": 29,
+        "lost": 101,
+        "goalsFor": 360,
+        "goalsAgainst": 436,
+        "points": 200,
+        "goalDifference": -76
+      },
+      {
+        "position": 9,
         "team": "EST. DE LA UNION",
         "played": 222,
         "won": 84,
@@ -487,88 +499,76 @@
         "goalDifference": -126
       },
       {
-        "position": 9,
-        "team": "NUEVA PALMIRA",
-        "played": 213,
-        "won": 84,
-        "drawn": 29,
-        "lost": 100,
-        "goalsFor": 351,
-        "goalsAgainst": 430,
-        "points": 196,
-        "goalDifference": -79
-      },
-      {
         "position": 10,
         "team": "R.DEL REDUCTO",
-        "played": 218,
-        "won": 78,
+        "played": 222,
+        "won": 80,
         "drawn": 30,
-        "lost": 110,
-        "goalsFor": 319,
-        "goalsAgainst": 512,
-        "points": 184,
-        "goalDifference": -193
+        "lost": 112,
+        "goalsFor": 323,
+        "goalsAgainst": 517,
+        "points": 188,
+        "goalDifference": -194
       },
       {
         "position": 11,
         "team": "INTERMEZZO",
-        "played": 209,
-        "won": 78,
+        "played": 213,
+        "won": 80,
         "drawn": 20,
-        "lost": 111,
-        "goalsFor": 379,
-        "goalsAgainst": 419,
-        "points": 176,
-        "goalDifference": -40
+        "lost": 113,
+        "goalsFor": 384,
+        "goalsAgainst": 423,
+        "points": 180,
+        "goalDifference": -39
       },
       {
         "position": 12,
         "team": "AEBU",
-        "played": 205,
-        "won": 70,
+        "played": 208,
+        "won": 71,
         "drawn": 23,
-        "lost": 112,
-        "goalsFor": 286,
-        "goalsAgainst": 422,
-        "points": 162,
-        "goalDifference": -136
+        "lost": 114,
+        "goalsFor": 287,
+        "goalsAgainst": 426,
+        "points": 164,
+        "goalDifference": -139
       },
       {
         "position": 13,
         "team": "SUR2000",
-        "played": 207,
+        "played": 211,
         "won": 47,
         "drawn": 22,
-        "lost": 138,
-        "goalsFor": 238,
-        "goalsAgainst": 498,
+        "lost": 142,
+        "goalsFor": 240,
+        "goalsAgainst": 514,
         "points": 116,
-        "goalDifference": -260
+        "goalDifference": -274
       },
       {
         "position": 14,
         "team": "NUEVO AMERICA",
-        "played": 201,
-        "won": 23,
+        "played": 204,
+        "won": 24,
         "drawn": 16,
-        "lost": 162,
-        "goalsFor": 127,
-        "goalsAgainst": 642,
-        "points": 62,
-        "goalDifference": -515
+        "lost": 164,
+        "goalsFor": 133,
+        "goalsAgainst": 651,
+        "points": 64,
+        "goalDifference": -518
       },
       {
         "position": 15,
         "team": "NVO. AMANECER",
-        "played": 200,
+        "played": 208,
         "won": 4,
-        "drawn": 4,
-        "lost": 192,
-        "goalsFor": 45,
-        "goalsAgainst": 763,
-        "points": 10,
-        "goalDifference": -718
+        "drawn": 5,
+        "lost": 199,
+        "goalsFor": 50,
+        "goalsAgainst": 786,
+        "points": 11,
+        "goalDifference": -736
       }
     ]
   },
@@ -1465,98 +1465,98 @@
             {
               "position": 1,
               "team": "ALAS ROJAS",
-              "played": 13,
-              "won": 13,
+              "played": 14,
+              "won": 14,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 54,
+              "goalsFor": 62,
               "goalsAgainst": 9,
-              "points": 26,
-              "goalDifference": 45
+              "points": 28,
+              "goalDifference": 53
             },
             {
               "position": 2,
               "team": "TERREMOTO",
-              "played": 13,
-              "won": 12,
+              "played": 14,
+              "won": 13,
               "drawn": 0,
               "lost": 1,
-              "goalsFor": 50,
+              "goalsFor": 58,
               "goalsAgainst": 5,
-              "points": 24,
-              "goalDifference": 45
+              "points": 26,
+              "goalDifference": 53
             },
             {
               "position": 3,
               "team": "DRYCO",
-              "played": 13,
-              "won": 10,
+              "played": 14,
+              "won": 11,
               "drawn": 1,
               "lost": 2,
-              "goalsFor": 40,
+              "goalsFor": 42,
               "goalsAgainst": 22,
-              "points": 21,
-              "goalDifference": 18
+              "points": 23,
+              "goalDifference": 20
             },
             {
               "position": 4,
               "team": "DEP.ORIENTAL",
-              "played": 13,
-              "won": 10,
+              "played": 14,
+              "won": 11,
               "drawn": 1,
               "lost": 2,
-              "goalsFor": 36,
+              "goalsFor": 38,
               "goalsAgainst": 10,
-              "points": 20,
-              "goalDifference": 26
+              "points": 22,
+              "goalDifference": 28
             },
             {
               "position": 5,
               "team": "EXPLORADORES",
-              "played": 13,
+              "played": 14,
               "won": 9,
               "drawn": 1,
-              "lost": 3,
+              "lost": 4,
               "goalsFor": 23,
-              "goalsAgainst": 16,
+              "goalsAgainst": 24,
               "points": 19,
-              "goalDifference": 7
+              "goalDifference": -1
             },
             {
               "position": 6,
               "team": "URUGUAY BUCEO",
-              "played": 13,
-              "won": 7,
+              "played": 14,
+              "won": 8,
               "drawn": 1,
               "lost": 5,
-              "goalsFor": 28,
+              "goalsFor": 30,
               "goalsAgainst": 18,
-              "points": 15,
-              "goalDifference": 10
+              "points": 17,
+              "goalDifference": 12
             },
             {
               "position": 7,
               "team": "R.DEL REDUCTO",
-              "played": 12,
-              "won": 7,
+              "played": 13,
+              "won": 8,
               "drawn": 0,
               "lost": 5,
-              "goalsFor": 28,
+              "goalsFor": 30,
               "goalsAgainst": 28,
-              "points": 14,
-              "goalDifference": 0
+              "points": 16,
+              "goalDifference": 2
             },
             {
               "position": 8,
               "team": "STOCKOLMO",
-              "played": 13,
+              "played": 14,
               "won": 7,
               "drawn": 0,
-              "lost": 6,
+              "lost": 7,
               "goalsFor": 17,
-              "goalsAgainst": 27,
+              "goalsAgainst": 35,
               "points": 14,
-              "goalDifference": -10
+              "goalDifference": -18
             },
             {
               "position": 9,
@@ -1573,14 +1573,14 @@
             {
               "position": 10,
               "team": "SUR2000",
-              "played": 8,
+              "played": 9,
               "won": 1,
               "drawn": 0,
-              "lost": 7,
+              "lost": 8,
               "goalsFor": 2,
-              "goalsAgainst": 14,
+              "goalsAgainst": 16,
               "points": 2,
-              "goalDifference": -12
+              "goalDifference": -14
             },
             {
               "position": 11,
@@ -1597,26 +1597,26 @@
             {
               "position": 12,
               "team": "AEBU",
-              "played": 10,
+              "played": 11,
               "won": 1,
               "drawn": 0,
-              "lost": 9,
+              "lost": 10,
               "goalsFor": 2,
-              "goalsAgainst": 18,
+              "goalsAgainst": 20,
               "points": 2,
-              "goalDifference": -16
+              "goalDifference": -18
             },
             {
               "position": 13,
               "team": "INTERMEZZO",
-              "played": 7,
+              "played": 8,
               "won": 0,
               "drawn": 0,
-              "lost": 7,
+              "lost": 8,
               "goalsFor": 0,
-              "goalsAgainst": 14,
+              "goalsAgainst": 16,
               "points": 0,
-              "goalDifference": -14
+              "goalDifference": -16
             },
             {
               "position": 14,
@@ -1633,14 +1633,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 9,
+              "played": 10,
               "won": 0,
               "drawn": 0,
-              "lost": 9,
+              "lost": 10,
               "goalsFor": 0,
-              "goalsAgainst": 18,
+              "goalsAgainst": 20,
               "points": 0,
-              "goalDifference": -18
+              "goalDifference": -20
             }
           ],
           "results": [
@@ -2231,6 +2231,48 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
               "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 2,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 2,
+              "awayGoals": 0
             }
           ],
           "nextGames": [
@@ -2247,32 +2289,12 @@
               "away": "R.DEL REDUCTO"
             },
             {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
               "home": "EST. DE LA UNION",
               "away": "INTERMEZZO"
             },
             {
               "home": "EST. DE LA UNION",
               "away": "SUR2000"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
             },
             {
               "home": "INTERMEZZO",
@@ -2285,10 +2307,6 @@
             {
               "home": "INTERMEZZO",
               "away": "NVO. AMANECER"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
             },
             {
               "home": "INTERMEZZO",
@@ -2325,98 +2343,98 @@
             {
               "position": 1,
               "team": "ALAS ROJAS",
-              "played": 27,
-              "won": 27,
+              "played": 28,
+              "won": 28,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 111,
+              "goalsFor": 119,
               "goalsAgainst": 11,
-              "points": 54,
-              "goalDifference": 100
+              "points": 56,
+              "goalDifference": 108
             },
             {
               "position": 2,
               "team": "TERREMOTO",
-              "played": 27,
-              "won": 25,
+              "played": 28,
+              "won": 26,
               "drawn": 0,
               "lost": 2,
-              "goalsFor": 101,
+              "goalsFor": 109,
               "goalsAgainst": 8,
-              "points": 50,
-              "goalDifference": 93
+              "points": 52,
+              "goalDifference": 101
             },
             {
               "position": 3,
               "team": "DEP.ORIENTAL",
-              "played": 27,
-              "won": 22,
+              "played": 28,
+              "won": 23,
               "drawn": 1,
               "lost": 4,
-              "goalsFor": 70,
+              "goalsFor": 72,
               "goalsAgainst": 23,
-              "points": 44,
-              "goalDifference": 47
+              "points": 46,
+              "goalDifference": 49
             },
             {
               "position": 4,
               "team": "DRYCO",
-              "played": 27,
-              "won": 21,
+              "played": 28,
+              "won": 22,
               "drawn": 1,
               "lost": 5,
-              "goalsFor": 75,
+              "goalsFor": 77,
               "goalsAgainst": 38,
-              "points": 43,
-              "goalDifference": 37
+              "points": 45,
+              "goalDifference": 39
             },
             {
               "position": 5,
               "team": "EXPLORADORES",
-              "played": 27,
+              "played": 28,
               "won": 18,
               "drawn": 2,
-              "lost": 7,
+              "lost": 8,
               "goalsFor": 50,
-              "goalsAgainst": 27,
+              "goalsAgainst": 35,
               "points": 38,
-              "goalDifference": 23
+              "goalDifference": 15
             },
             {
               "position": 6,
               "team": "R.DEL REDUCTO",
-              "played": 26,
-              "won": 16,
+              "played": 27,
+              "won": 17,
               "drawn": 1,
               "lost": 9,
-              "goalsFor": 61,
+              "goalsFor": 63,
               "goalsAgainst": 49,
-              "points": 33,
-              "goalDifference": 12
+              "points": 35,
+              "goalDifference": 14
             },
             {
               "position": 7,
               "team": "URUGUAY BUCEO",
-              "played": 27,
-              "won": 14,
+              "played": 28,
+              "won": 15,
               "drawn": 2,
               "lost": 11,
-              "goalsFor": 45,
+              "goalsFor": 47,
               "goalsAgainst": 49,
-              "points": 30,
-              "goalDifference": -4
+              "points": 32,
+              "goalDifference": -2
             },
             {
               "position": 8,
               "team": "STOCKOLMO",
-              "played": 27,
+              "played": 28,
               "won": 14,
               "drawn": 1,
-              "lost": 12,
+              "lost": 13,
               "goalsFor": 36,
-              "goalsAgainst": 52,
+              "goalsAgainst": 60,
               "points": 29,
-              "goalDifference": -16
+              "goalDifference": -24
             },
             {
               "position": 9,
@@ -2433,14 +2451,14 @@
             {
               "position": 10,
               "team": "SUR2000",
-              "played": 18,
+              "played": 19,
               "won": 2,
               "drawn": 0,
-              "lost": 16,
+              "lost": 17,
               "goalsFor": 4,
-              "goalsAgainst": 32,
+              "goalsAgainst": 34,
               "points": 4,
-              "goalDifference": -28
+              "goalDifference": -30
             },
             {
               "position": 11,
@@ -2457,38 +2475,38 @@
             {
               "position": 12,
               "team": "AEBU",
-              "played": 19,
+              "played": 20,
               "won": 1,
               "drawn": 0,
-              "lost": 18,
+              "lost": 19,
               "goalsFor": 2,
-              "goalsAgainst": 36,
+              "goalsAgainst": 38,
               "points": 2,
-              "goalDifference": -34
+              "goalDifference": -36
             },
             {
               "position": 13,
               "team": "INTERMEZZO",
-              "played": 16,
+              "played": 17,
               "won": 0,
               "drawn": 0,
-              "lost": 16,
+              "lost": 17,
               "goalsFor": 0,
-              "goalsAgainst": 32,
+              "goalsAgainst": 34,
               "points": 0,
-              "goalDifference": -32
+              "goalDifference": -34
             },
             {
               "position": 14,
               "team": "NVO. AMANECER",
-              "played": 18,
+              "played": 19,
               "won": 0,
               "drawn": 0,
-              "lost": 18,
+              "lost": 19,
               "goalsFor": 0,
-              "goalsAgainst": 36,
+              "goalsAgainst": 38,
               "points": 0,
-              "goalDifference": -36
+              "goalDifference": -38
             },
             {
               "position": 15,
@@ -3735,6 +3753,48 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
               "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 2,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 8,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 2,
+              "awayGoals": 0
             }
           ],
           "nextGames": [
@@ -3751,32 +3811,12 @@
               "away": "R.DEL REDUCTO"
             },
             {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
               "home": "EST. DE LA UNION",
               "away": "INTERMEZZO"
             },
             {
               "home": "EST. DE LA UNION",
               "away": "SUR2000"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
             },
             {
               "home": "INTERMEZZO",
@@ -3789,10 +3829,6 @@
             {
               "home": "INTERMEZZO",
               "away": "NVO. AMANECER"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
             },
             {
               "home": "INTERMEZZO",
@@ -4816,6 +4852,18 @@
             },
             {
               "position": 7,
+              "team": "DRYCO",
+              "played": 14,
+              "won": 8,
+              "drawn": 2,
+              "lost": 4,
+              "goalsFor": 34,
+              "goalsAgainst": 28,
+              "points": 18,
+              "goalDifference": 6
+            },
+            {
+              "position": 8,
               "team": "INTERMEZZO",
               "played": 14,
               "won": 7,
@@ -4825,18 +4873,6 @@
               "goalsAgainst": 18,
               "points": 16,
               "goalDifference": 15
-            },
-            {
-              "position": 8,
-              "team": "DRYCO",
-              "played": 13,
-              "won": 7,
-              "drawn": 2,
-              "lost": 4,
-              "goalsFor": 32,
-              "goalsAgainst": 28,
-              "points": 16,
-              "goalDifference": 4
             },
             {
               "position": 9,
@@ -4889,14 +4925,14 @@
             {
               "position": 13,
               "team": "NVO. AMANECER",
-              "played": 11,
+              "played": 12,
               "won": 0,
               "drawn": 0,
-              "lost": 11,
+              "lost": 12,
               "goalsFor": 0,
-              "goalsAgainst": 22,
+              "goalsAgainst": 24,
               "points": 0,
-              "goalDifference": -22
+              "goalDifference": -24
             },
             {
               "position": 14,
@@ -5584,6 +5620,13 @@
             },
             {
               "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 2,
@@ -5629,10 +5672,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             },
             {
               "home": "NUEVO AMERICA",
@@ -5725,14 +5764,14 @@
             {
               "position": 7,
               "team": "DRYCO",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 0,
               "lost": 0,
               "goalsFor": 0,
               "goalsAgainst": 0,
-              "points": 31,
-              "goalDifference": 0
+              "points": 33,
+              "goalDifference": 2
             },
             {
               "position": 8,
@@ -5750,10 +5789,10 @@
               "position": 9,
               "team": "EXPLORADORES",
               "played": 28,
-              "won": 14,
+              "won": 15,
               "drawn": 3,
               "lost": 10,
-              "goalsFor": 54,
+              "goalsFor": 56,
               "goalsAgainst": 54,
               "points": 27,
               "goalDifference": -23
@@ -5797,14 +5836,14 @@
             {
               "position": 13,
               "team": "NVO. AMANECER",
-              "played": 22,
+              "played": 23,
               "won": 15,
               "drawn": 6,
               "lost": 7,
               "goalsFor": 67,
               "goalsAgainst": 42,
               "points": 0,
-              "goalDifference": -44
+              "goalDifference": -46
             },
             {
               "position": 14,
@@ -7199,6 +7238,13 @@
             },
             {
               "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 2,
@@ -7244,10 +7290,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             },
             {
               "home": "NUEVO AMERICA",
@@ -8583,14 +8625,14 @@
             {
               "position": 4,
               "team": "DRYCO",
-              "played": 13,
-              "won": 10,
+              "played": 14,
+              "won": 11,
               "drawn": 2,
               "lost": 1,
-              "goalsFor": 46,
+              "goalsFor": 48,
               "goalsAgainst": 14,
-              "points": 22,
-              "goalDifference": 32
+              "points": 24,
+              "goalDifference": 34
             },
             {
               "position": 5,
@@ -8715,14 +8757,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 0,
-              "lost": 13,
+              "lost": 14,
               "goalsFor": 0,
-              "goalsAgainst": 26,
+              "goalsAgainst": 28,
               "points": 0,
-              "goalDifference": -26
+              "goalDifference": -28
             }
           ],
           "results": [
@@ -9143,7 +9185,20 @@
               "home": "NVO. AMANECER",
               "away": "EXPLORADORES",
               "homeGoals": 0,
-              "awayGoals": 2
+              "awayGoals": 2,
+              "details": {
+                "date": "2026-10-10",
+                "venue": "Nuevo Amanecer",
+                "sourceTeam": "EXPLORADORES",
+                "sourceScore": {
+                  "home": "NVO. AMANECER",
+                  "away": "EXPLORADORES",
+                  "homeGoals": 0,
+                  "awayGoals": 2
+                },
+                "goals": [],
+                "note": "No se presentó"
+              }
             },
             {
               "round": "6ª fecha",
@@ -9743,6 +9798,13 @@
             },
             {
               "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 8,
@@ -9767,7 +9829,20 @@
               "home": "TERREMOTO",
               "away": "EXPLORADORES",
               "homeGoals": 1,
-              "awayGoals": 0
+              "awayGoals": 0,
+              "details": {
+                "date": "2026-11-28",
+                "venue": "Terremoto",
+                "sourceTeam": "EXPLORADORES",
+                "sourceScore": {
+                  "home": "TERREMOTO",
+                  "away": "EXPLORADORES",
+                  "homeGoals": 1,
+                  "awayGoals": 0
+                },
+                "goals": [],
+                "note": null
+              }
             },
             {
               "round": "15ª fecha",
@@ -9788,10 +9863,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         },
@@ -9835,6 +9906,18 @@
             },
             {
               "position": 4,
+              "team": "DRYCO",
+              "played": 28,
+              "won": 21,
+              "drawn": 2,
+              "lost": 5,
+              "goalsFor": 103,
+              "goalsAgainst": 31,
+              "points": 44,
+              "goalDifference": 72
+            },
+            {
+              "position": 5,
               "team": "EXPLORADORES",
               "played": 28,
               "won": 20,
@@ -9844,18 +9927,6 @@
               "goalsAgainst": 25,
               "points": 42,
               "goalDifference": 74
-            },
-            {
-              "position": 5,
-              "team": "DRYCO",
-              "played": 27,
-              "won": 20,
-              "drawn": 2,
-              "lost": 5,
-              "goalsFor": 101,
-              "goalsAgainst": 31,
-              "points": 42,
-              "goalDifference": 70
             },
             {
               "position": 6,
@@ -9968,14 +10039,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 26,
+              "played": 27,
               "won": 0,
               "drawn": 0,
-              "lost": 26,
+              "lost": 27,
               "goalsFor": 0,
-              "goalsAgainst": 52,
+              "goalsAgainst": 54,
               "points": 0,
-              "goalDifference": -52
+              "goalDifference": -54
             }
           ],
           "results": [
@@ -11478,7 +11549,20 @@
               "home": "NVO. AMANECER",
               "away": "EXPLORADORES",
               "homeGoals": 0,
-              "awayGoals": 2
+              "awayGoals": 2,
+              "details": {
+                "date": "2026-10-10",
+                "venue": "Nuevo Amanecer",
+                "sourceTeam": "EXPLORADORES",
+                "sourceScore": {
+                  "home": "NVO. AMANECER",
+                  "away": "EXPLORADORES",
+                  "homeGoals": 0,
+                  "awayGoals": 2
+                },
+                "goals": [],
+                "note": "No se presentó"
+              }
             },
             {
               "round": "Clausura · 6ª fecha",
@@ -12078,6 +12162,13 @@
             },
             {
               "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 8,
@@ -12102,7 +12193,20 @@
               "home": "TERREMOTO",
               "away": "EXPLORADORES",
               "homeGoals": 1,
-              "awayGoals": 0
+              "awayGoals": 0,
+              "details": {
+                "date": "2026-11-28",
+                "venue": "Terremoto",
+                "sourceTeam": "EXPLORADORES",
+                "sourceScore": {
+                  "home": "TERREMOTO",
+                  "away": "EXPLORADORES",
+                  "homeGoals": 1,
+                  "awayGoals": 0
+                },
+                "goals": [],
+                "note": null
+              }
             },
             {
               "round": "Clausura · 15ª fecha",
@@ -12123,10 +12227,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         }
@@ -13121,6 +13221,18 @@
             },
             {
               "position": 6,
+              "team": "DRYCO",
+              "played": 14,
+              "won": 8,
+              "drawn": 1,
+              "lost": 5,
+              "goalsFor": 38,
+              "goalsAgainst": 23,
+              "points": 17,
+              "goalDifference": 15
+            },
+            {
+              "position": 7,
               "team": "AEBU",
               "played": 13,
               "won": 8,
@@ -13130,18 +13242,6 @@
               "goalsAgainst": 11,
               "points": 17,
               "goalDifference": 9
-            },
-            {
-              "position": 7,
-              "team": "DRYCO",
-              "played": 13,
-              "won": 7,
-              "drawn": 1,
-              "lost": 5,
-              "goalsFor": 36,
-              "goalsAgainst": 23,
-              "points": 15,
-              "goalDifference": 13
             },
             {
               "position": 8,
@@ -13230,14 +13330,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 0,
-              "lost": 13,
+              "lost": 14,
               "goalsFor": 0,
-              "goalsAgainst": 26,
+              "goalsAgainst": 28,
               "points": 0,
-              "goalDifference": -26
+              "goalDifference": -28
             }
           ],
           "results": [
@@ -13922,6 +14022,13 @@
             },
             {
               "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 7,
@@ -13967,10 +14074,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         },
@@ -14039,14 +14142,14 @@
             {
               "position": 6,
               "team": "DRYCO",
-              "played": 27,
-              "won": 16,
+              "played": 28,
+              "won": 17,
               "drawn": 4,
               "lost": 7,
-              "goalsFor": 74,
+              "goalsFor": 76,
               "goalsAgainst": 36,
-              "points": 36,
-              "goalDifference": 38
+              "points": 38,
+              "goalDifference": 40
             },
             {
               "position": 7,
@@ -14147,14 +14250,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 1,
-              "lost": 26,
+              "lost": 27,
               "goalsFor": 1,
-              "goalsAgainst": 76,
+              "goalsAgainst": 78,
               "points": 1,
-              "goalDifference": -75
+              "goalDifference": -77
             }
           ],
           "results": [
@@ -15574,6 +15677,13 @@
             },
             {
               "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 7,
@@ -15619,10 +15729,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         }
@@ -16594,14 +16700,14 @@
             {
               "position": 4,
               "team": "DRYCO",
-              "played": 13,
-              "won": 8,
+              "played": 14,
+              "won": 9,
               "drawn": 3,
               "lost": 2,
-              "goalsFor": 29,
-              "goalsAgainst": 14,
-              "points": 19,
-              "goalDifference": 15
+              "goalsFor": 31,
+              "goalsAgainst": 15,
+              "points": 21,
+              "goalDifference": 16
             },
             {
               "position": 5,
@@ -16726,14 +16832,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 0,
-              "lost": 13,
-              "goalsFor": 3,
-              "goalsAgainst": 57,
+              "lost": 14,
+              "goalsFor": 4,
+              "goalsAgainst": 59,
               "points": 0,
-              "goalDifference": -54
+              "goalDifference": -55
             }
           ],
           "results": [
@@ -17418,6 +17524,13 @@
             },
             {
               "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 3,
@@ -17463,10 +17576,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         },
@@ -17498,6 +17607,18 @@
             },
             {
               "position": 3,
+              "team": "DRYCO",
+              "played": 28,
+              "won": 18,
+              "drawn": 5,
+              "lost": 5,
+              "goalsFor": 74,
+              "goalsAgainst": 36,
+              "points": 41,
+              "goalDifference": 38
+            },
+            {
+              "position": 4,
               "team": "NUEVA PALMIRA",
               "played": 28,
               "won": 18,
@@ -17507,18 +17628,6 @@
               "goalsAgainst": 30,
               "points": 39,
               "goalDifference": 40
-            },
-            {
-              "position": 4,
-              "team": "DRYCO",
-              "played": 27,
-              "won": 17,
-              "drawn": 5,
-              "lost": 5,
-              "goalsFor": 72,
-              "goalsAgainst": 35,
-              "points": 39,
-              "goalDifference": 37
             },
             {
               "position": 5,
@@ -17643,14 +17752,14 @@
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 0,
-              "lost": 27,
-              "goalsFor": 7,
-              "goalsAgainst": 142,
+              "lost": 28,
+              "goalsFor": 8,
+              "goalsAgainst": 144,
               "points": 0,
-              "goalDifference": -135
+              "goalDifference": -136
             }
           ],
           "results": [
@@ -19070,6 +19179,13 @@
             },
             {
               "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
               "home": "DEP.ORIENTAL",
               "away": "SUR2000",
               "homeGoals": 3,
@@ -19115,10 +19231,6 @@
             {
               "home": "AEBU",
               "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
             }
           ]
         }
@@ -20054,85 +20166,85 @@
             {
               "position": 1,
               "team": "STOCKOLMO",
-              "played": 13,
-              "won": 13,
+              "played": 14,
+              "won": 14,
               "drawn": 0,
               "lost": 0,
-              "goalsFor": 50,
-              "goalsAgainst": 6,
-              "points": 26,
-              "goalDifference": 44
+              "goalsFor": 57,
+              "goalsAgainst": 7,
+              "points": 28,
+              "goalDifference": 50
             },
             {
               "position": 2,
               "team": "EXPLORADORES",
-              "played": 13,
-              "won": 10,
+              "played": 14,
+              "won": 11,
               "drawn": 1,
               "lost": 2,
-              "goalsFor": 52,
+              "goalsFor": 54,
               "goalsAgainst": 14,
-              "points": 21,
-              "goalDifference": 38
+              "points": 23,
+              "goalDifference": 40
             },
             {
               "position": 3,
               "team": "DEP.ORIENTAL",
-              "played": 13,
-              "won": 8,
+              "played": 14,
+              "won": 9,
               "drawn": 4,
               "lost": 1,
-              "goalsFor": 44,
-              "goalsAgainst": 9,
-              "points": 20,
-              "goalDifference": 35
+              "goalsFor": 53,
+              "goalsAgainst": 10,
+              "points": 22,
+              "goalDifference": 43
             },
             {
               "position": 4,
               "team": "INTERMEZZO",
-              "played": 13,
-              "won": 9,
+              "played": 14,
+              "won": 10,
               "drawn": 0,
               "lost": 4,
-              "goalsFor": 31,
+              "goalsFor": 32,
               "goalsAgainst": 17,
-              "points": 18,
-              "goalDifference": 14
+              "points": 20,
+              "goalDifference": 15
             },
             {
               "position": 5,
               "team": "NUEVA PALMIRA",
-              "played": 13,
-              "won": 7,
+              "played": 14,
+              "won": 8,
               "drawn": 4,
               "lost": 2,
-              "goalsFor": 29,
-              "goalsAgainst": 19,
-              "points": 18,
-              "goalDifference": 10
+              "goalsFor": 33,
+              "goalsAgainst": 20,
+              "points": 20,
+              "goalDifference": 13
             },
             {
               "position": 6,
               "team": "AEBU",
-              "played": 12,
-              "won": 7,
+              "played": 13,
+              "won": 8,
               "drawn": 1,
               "lost": 4,
-              "goalsFor": 22,
+              "goalsFor": 23,
               "goalsAgainst": 11,
-              "points": 15,
-              "goalDifference": 11
+              "points": 17,
+              "goalDifference": 12
             },
             {
               "position": 7,
               "team": "DRYCO",
-              "played": 13,
+              "played": 14,
               "won": 5,
-              "drawn": 3,
+              "drawn": 4,
               "lost": 5,
-              "goalsFor": 26,
-              "goalsAgainst": 24,
-              "points": 13,
+              "goalsFor": 28,
+              "goalsAgainst": 26,
+              "points": 14,
               "goalDifference": 2
             },
             {
@@ -20150,86 +20262,86 @@
             {
               "position": 9,
               "team": "SUR2000",
-              "played": 13,
+              "played": 14,
               "won": 5,
               "drawn": 1,
-              "lost": 7,
-              "goalsFor": 22,
-              "goalsAgainst": 42,
+              "lost": 8,
+              "goalsFor": 23,
+              "goalsAgainst": 51,
               "points": 11,
-              "goalDifference": -20
+              "goalDifference": -28
             },
             {
               "position": 10,
               "team": "URUGUAY BUCEO",
-              "played": 13,
+              "played": 14,
               "won": 3,
               "drawn": 4,
-              "lost": 6,
+              "lost": 7,
               "goalsFor": 15,
-              "goalsAgainst": 22,
+              "goalsAgainst": 23,
               "points": 10,
-              "goalDifference": -7
+              "goalDifference": -8
             },
             {
               "position": 11,
               "team": "TERREMOTO",
-              "played": 13,
+              "played": 14,
               "won": 3,
               "drawn": 4,
-              "lost": 6,
+              "lost": 7,
               "goalsFor": 10,
-              "goalsAgainst": 23,
+              "goalsAgainst": 25,
               "points": 10,
-              "goalDifference": -13
+              "goalDifference": -15
             },
             {
               "position": 12,
               "team": "NVO. AMANECER",
-              "played": 12,
+              "played": 13,
               "won": 2,
-              "drawn": 3,
+              "drawn": 4,
               "lost": 7,
-              "goalsFor": 15,
-              "goalsAgainst": 31,
-              "points": 6,
+              "goalsFor": 17,
+              "goalsAgainst": 33,
+              "points": 7,
               "goalDifference": -16
             },
             {
               "position": 13,
               "team": "R.DEL REDUCTO",
-              "played": 12,
+              "played": 13,
               "won": 3,
               "drawn": 0,
-              "lost": 9,
+              "lost": 10,
               "goalsFor": 9,
-              "goalsAgainst": 30,
+              "goalsAgainst": 31,
               "points": 6,
-              "goalDifference": -21
+              "goalDifference": -22
             },
             {
               "position": 14,
               "team": "ALAS ROJAS",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 4,
-              "lost": 9,
-              "goalsFor": 12,
-              "goalsAgainst": 39,
+              "lost": 10,
+              "goalsFor": 13,
+              "goalsAgainst": 46,
               "points": 4,
-              "goalDifference": -27
+              "goalDifference": -33
             },
             {
               "position": 15,
               "team": "NUEVO AMERICA",
-              "played": 12,
+              "played": 13,
               "won": 0,
               "drawn": 2,
-              "lost": 10,
-              "goalsFor": 2,
-              "goalsAgainst": 40,
+              "lost": 11,
+              "goalsFor": 3,
+              "goalsAgainst": 44,
               "points": 2,
-              "goalDifference": -38
+              "goalDifference": -41
             }
           ],
           "results": [
@@ -20904,39 +21016,60 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
               "awayGoals": 3
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 2,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 9,
+              "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 1,
+              "awayGoals": 7
+            },
+            {
+              "round": "15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 4,
+              "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 0,
+              "awayGoals": 1
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             },
             {
@@ -20950,85 +21083,85 @@
             {
               "position": 1,
               "team": "STOCKOLMO",
-              "played": 27,
-              "won": 26,
+              "played": 28,
+              "won": 27,
               "drawn": 1,
               "lost": 0,
-              "goalsFor": 117,
-              "goalsAgainst": 10,
-              "points": 53,
-              "goalDifference": 107
+              "goalsFor": 124,
+              "goalsAgainst": 11,
+              "points": 55,
+              "goalDifference": 113
             },
             {
               "position": 2,
               "team": "EXPLORADORES",
-              "played": 27,
-              "won": 23,
+              "played": 28,
+              "won": 24,
               "drawn": 1,
               "lost": 3,
-              "goalsFor": 106,
+              "goalsFor": 108,
               "goalsAgainst": 24,
-              "points": 47,
-              "goalDifference": 82
+              "points": 49,
+              "goalDifference": 84
             },
             {
               "position": 3,
               "team": "DEP.ORIENTAL",
-              "played": 27,
-              "won": 20,
+              "played": 28,
+              "won": 21,
               "drawn": 5,
               "lost": 2,
-              "goalsFor": 110,
-              "goalsAgainst": 22,
-              "points": 45,
-              "goalDifference": 88
+              "goalsFor": 119,
+              "goalsAgainst": 23,
+              "points": 47,
+              "goalDifference": 96
             },
             {
               "position": 4,
               "team": "NUEVA PALMIRA",
-              "played": 27,
-              "won": 16,
+              "played": 28,
+              "won": 17,
               "drawn": 5,
               "lost": 6,
-              "goalsFor": 57,
-              "goalsAgainst": 43,
-              "points": 37,
-              "goalDifference": 14
+              "goalsFor": 61,
+              "goalsAgainst": 44,
+              "points": 39,
+              "goalDifference": 17
             },
             {
               "position": 5,
               "team": "INTERMEZZO",
-              "played": 27,
-              "won": 15,
+              "played": 28,
+              "won": 16,
               "drawn": 3,
               "lost": 9,
-              "goalsFor": 65,
+              "goalsFor": 66,
               "goalsAgainst": 40,
-              "points": 33,
-              "goalDifference": 25
+              "points": 35,
+              "goalDifference": 26
             },
             {
               "position": 6,
               "team": "AEBU",
-              "played": 26,
-              "won": 14,
+              "played": 27,
+              "won": 15,
               "drawn": 4,
               "lost": 8,
-              "goalsFor": 53,
+              "goalsFor": 54,
               "goalsAgainst": 30,
-              "points": 32,
-              "goalDifference": 23
+              "points": 34,
+              "goalDifference": 24
             },
             {
               "position": 7,
               "team": "DRYCO",
-              "played": 27,
+              "played": 28,
               "won": 10,
-              "drawn": 5,
+              "drawn": 6,
               "lost": 12,
-              "goalsFor": 42,
-              "goalsAgainst": 57,
-              "points": 25,
+              "goalsFor": 44,
+              "goalsAgainst": 59,
+              "points": 26,
               "goalDifference": -15
             },
             {
@@ -21046,86 +21179,86 @@
             {
               "position": 9,
               "team": "SUR2000",
-              "played": 27,
+              "played": 28,
               "won": 9,
               "drawn": 3,
-              "lost": 15,
-              "goalsFor": 46,
-              "goalsAgainst": 80,
+              "lost": 16,
+              "goalsFor": 47,
+              "goalsAgainst": 89,
               "points": 21,
-              "goalDifference": -34
+              "goalDifference": -42
             },
             {
               "position": 10,
               "team": "URUGUAY BUCEO",
-              "played": 27,
+              "played": 28,
               "won": 7,
               "drawn": 6,
-              "lost": 14,
+              "lost": 15,
               "goalsFor": 35,
-              "goalsAgainst": 41,
+              "goalsAgainst": 42,
               "points": 20,
-              "goalDifference": -6
+              "goalDifference": -7
             },
             {
               "position": 11,
               "team": "TERREMOTO",
-              "played": 27,
+              "played": 28,
               "won": 7,
               "drawn": 5,
-              "lost": 15,
+              "lost": 16,
               "goalsFor": 21,
-              "goalsAgainst": 47,
+              "goalsAgainst": 49,
               "points": 19,
-              "goalDifference": -26
+              "goalDifference": -28
             },
             {
               "position": 12,
               "team": "ALAS ROJAS",
-              "played": 27,
+              "played": 28,
               "won": 5,
               "drawn": 7,
-              "lost": 15,
-              "goalsFor": 33,
-              "goalsAgainst": 75,
+              "lost": 16,
+              "goalsFor": 34,
+              "goalsAgainst": 82,
               "points": 17,
-              "goalDifference": -42
+              "goalDifference": -48
             },
             {
               "position": 13,
               "team": "R.DEL REDUCTO",
-              "played": 26,
+              "played": 27,
               "won": 7,
               "drawn": 2,
-              "lost": 17,
+              "lost": 18,
               "goalsFor": 31,
-              "goalsAgainst": 77,
+              "goalsAgainst": 78,
               "points": 15,
-              "goalDifference": -46
+              "goalDifference": -47
             },
             {
               "position": 14,
               "team": "NVO. AMANECER",
-              "played": 26,
+              "played": 27,
               "won": 4,
-              "drawn": 3,
+              "drawn": 4,
               "lost": 19,
-              "goalsFor": 27,
-              "goalsAgainst": 75,
-              "points": 9,
+              "goalsFor": 29,
+              "goalsAgainst": 77,
+              "points": 10,
               "goalDifference": -48
             },
             {
               "position": 15,
               "team": "NUEVO AMERICA",
-              "played": 26,
+              "played": 27,
               "won": 0,
               "drawn": 2,
-              "lost": 24,
-              "goalsFor": 7,
-              "goalsAgainst": 111,
+              "lost": 25,
+              "goalsFor": 8,
+              "goalsAgainst": 115,
               "points": 2,
-              "goalDifference": -104
+              "goalDifference": -107
             }
           ],
           "results": [
@@ -22535,39 +22668,60 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
               "awayGoals": 3
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 2,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 9,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 1,
+              "awayGoals": 7
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 4,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 0,
+              "awayGoals": 1
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             },
             {
@@ -23508,110 +23662,110 @@
             {
               "position": 1,
               "team": "TERREMOTO",
-              "played": 13,
+              "played": 14,
               "won": 11,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 1,
-              "goalsFor": 48,
-              "goalsAgainst": 8,
-              "points": 23,
+              "goalsFor": 49,
+              "goalsAgainst": 9,
+              "points": 24,
               "goalDifference": 40
             },
             {
               "position": 2,
               "team": "EXPLORADORES",
-              "played": 13,
+              "played": 14,
               "won": 9,
-              "drawn": 3,
+              "drawn": 4,
               "lost": 1,
-              "goalsFor": 67,
-              "goalsAgainst": 10,
-              "points": 21,
+              "goalsFor": 68,
+              "goalsAgainst": 11,
+              "points": 22,
               "goalDifference": 57
             },
             {
               "position": 3,
-              "team": "INTERMEZZO",
-              "played": 13,
+              "team": "URUGUAY BUCEO",
+              "played": 14,
               "won": 10,
-              "drawn": 1,
+              "drawn": 2,
               "lost": 2,
               "goalsFor": 42,
-              "goalsAgainst": 10,
-              "points": 20,
-              "goalDifference": 32
+              "goalsAgainst": 11,
+              "points": 22,
+              "goalDifference": 31
             },
             {
               "position": 4,
-              "team": "URUGUAY BUCEO",
-              "played": 13,
-              "won": 9,
+              "team": "R.DEL REDUCTO",
+              "played": 14,
+              "won": 10,
               "drawn": 2,
               "lost": 2,
-              "goalsFor": 40,
-              "goalsAgainst": 11,
-              "points": 20,
-              "goalDifference": 29
+              "goalsFor": 32,
+              "goalsAgainst": 13,
+              "points": 22,
+              "goalDifference": 19
             },
             {
               "position": 5,
-              "team": "R.DEL REDUCTO",
-              "played": 13,
-              "won": 9,
-              "drawn": 2,
-              "lost": 2,
-              "goalsFor": 30,
+              "team": "INTERMEZZO",
+              "played": 14,
+              "won": 10,
+              "drawn": 1,
+              "lost": 3,
+              "goalsFor": 43,
               "goalsAgainst": 12,
               "points": 20,
-              "goalDifference": 18
+              "goalDifference": 31
             },
             {
               "position": 6,
               "team": "ALAS ROJAS",
-              "played": 13,
-              "won": 9,
+              "played": 14,
+              "won": 10,
               "drawn": 0,
               "lost": 4,
-              "goalsFor": 46,
-              "goalsAgainst": 27,
-              "points": 18,
-              "goalDifference": 19
+              "goalsFor": 50,
+              "goalsAgainst": 30,
+              "points": 20,
+              "goalDifference": 20
             },
             {
               "position": 7,
               "team": "STOCKOLMO",
-              "played": 13,
+              "played": 14,
               "won": 8,
               "drawn": 2,
-              "lost": 3,
-              "goalsFor": 30,
-              "goalsAgainst": 13,
+              "lost": 4,
+              "goalsFor": 33,
+              "goalsAgainst": 17,
               "points": 17,
-              "goalDifference": 17
+              "goalDifference": 16
             },
             {
               "position": 8,
-              "team": "SUR2000",
-              "played": 13,
-              "won": 5,
-              "drawn": 2,
+              "team": "DEP.ORIENTAL",
+              "played": 14,
+              "won": 7,
+              "drawn": 1,
               "lost": 6,
-              "goalsFor": 26,
-              "goalsAgainst": 21,
-              "points": 12,
-              "goalDifference": 5
+              "goalsFor": 29,
+              "goalsAgainst": 20,
+              "points": 13,
+              "goalDifference": 9
             },
             {
               "position": 9,
-              "team": "DEP.ORIENTAL",
-              "played": 13,
-              "won": 6,
-              "drawn": 1,
-              "lost": 6,
-              "goalsFor": 28,
-              "goalsAgainst": 20,
-              "points": 11,
-              "goalDifference": 8
+              "team": "SUR2000",
+              "played": 14,
+              "won": 5,
+              "drawn": 2,
+              "lost": 7,
+              "goalsFor": 26,
+              "goalsAgainst": 22,
+              "points": 12,
+              "goalDifference": 4
             },
             {
               "position": 10,
@@ -23628,62 +23782,62 @@
             {
               "position": 11,
               "team": "DRYCO",
-              "played": 13,
-              "won": 3,
+              "played": 14,
+              "won": 4,
               "drawn": 1,
               "lost": 9,
-              "goalsFor": 15,
-              "goalsAgainst": 45,
-              "points": 7,
-              "goalDifference": -30
+              "goalsFor": 17,
+              "goalsAgainst": 46,
+              "points": 9,
+              "goalDifference": -29
             },
             {
               "position": 12,
               "team": "AEBU",
-              "played": 12,
-              "won": 2,
-              "drawn": 0,
-              "lost": 10,
-              "goalsFor": 11,
-              "goalsAgainst": 41,
-              "points": 4,
-              "goalDifference": -30
-            },
-            {
-              "position": 13,
-              "team": "NUEVA PALMIRA",
               "played": 13,
               "won": 2,
               "drawn": 0,
               "lost": 11,
               "goalsFor": 11,
-              "goalsAgainst": 55,
+              "goalsAgainst": 43,
+              "points": 4,
+              "goalDifference": -32
+            },
+            {
+              "position": 13,
+              "team": "NUEVO AMERICA",
+              "played": 13,
+              "won": 2,
+              "drawn": 0,
+              "lost": 11,
+              "goalsFor": 8,
+              "goalsAgainst": 52,
               "points": 4,
               "goalDifference": -44
             },
             {
               "position": 14,
-              "team": "NUEVO AMERICA",
-              "played": 12,
-              "won": 1,
+              "team": "NUEVA PALMIRA",
+              "played": 14,
+              "won": 2,
               "drawn": 0,
-              "lost": 11,
-              "goalsFor": 4,
-              "goalsAgainst": 50,
-              "points": 2,
+              "lost": 12,
+              "goalsFor": 13,
+              "goalsAgainst": 59,
+              "points": 4,
               "goalDifference": -46
             },
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 0,
-              "lost": 13,
-              "goalsFor": 1,
-              "goalsAgainst": 73,
+              "lost": 14,
+              "goalsFor": 2,
+              "goalsAgainst": 75,
               "points": 0,
-              "goalDifference": -72
+              "goalDifference": -73
             }
           ],
           "results": [
@@ -24365,39 +24519,60 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 2,
               "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 4,
+              "awayGoals": 3
+            },
+            {
+              "round": "15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 1,
+              "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 2,
+              "awayGoals": 4
+            },
+            {
+              "round": "15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 2,
+              "awayGoals": 1
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             }
           ]
@@ -24407,110 +24582,110 @@
             {
               "position": 1,
               "team": "EXPLORADORES",
-              "played": 27,
+              "played": 28,
               "won": 21,
-              "drawn": 4,
+              "drawn": 5,
               "lost": 2,
-              "goalsFor": 135,
-              "goalsAgainst": 18,
-              "points": 46,
+              "goalsFor": 136,
+              "goalsAgainst": 19,
+              "points": 47,
               "goalDifference": 117
             },
             {
               "position": 2,
               "team": "TERREMOTO",
-              "played": 27,
+              "played": 28,
               "won": 22,
-              "drawn": 2,
+              "drawn": 3,
               "lost": 3,
-              "goalsFor": 96,
-              "goalsAgainst": 26,
-              "points": 46,
+              "goalsFor": 97,
+              "goalsAgainst": 27,
+              "points": 47,
               "goalDifference": 70
             },
             {
               "position": 3,
               "team": "URUGUAY BUCEO",
-              "played": 27,
-              "won": 18,
+              "played": 28,
+              "won": 19,
               "drawn": 4,
               "lost": 5,
-              "goalsFor": 78,
+              "goalsFor": 80,
               "goalsAgainst": 26,
-              "points": 39,
-              "goalDifference": 52
+              "points": 41,
+              "goalDifference": 54
             },
             {
               "position": 4,
               "team": "STOCKOLMO",
-              "played": 27,
+              "played": 28,
               "won": 19,
               "drawn": 3,
-              "lost": 5,
-              "goalsFor": 68,
-              "goalsAgainst": 26,
+              "lost": 6,
+              "goalsFor": 71,
+              "goalsAgainst": 30,
               "points": 39,
-              "goalDifference": 42
+              "goalDifference": 41
             },
             {
               "position": 5,
               "team": "ALAS ROJAS",
-              "played": 27,
-              "won": 17,
+              "played": 28,
+              "won": 18,
               "drawn": 3,
               "lost": 7,
-              "goalsFor": 75,
-              "goalsAgainst": 40,
-              "points": 37,
-              "goalDifference": 35
+              "goalsFor": 79,
+              "goalsAgainst": 43,
+              "points": 39,
+              "goalDifference": 36
             },
             {
               "position": 6,
               "team": "R.DEL REDUCTO",
-              "played": 27,
-              "won": 16,
+              "played": 28,
+              "won": 17,
               "drawn": 4,
               "lost": 7,
-              "goalsFor": 53,
-              "goalsAgainst": 26,
-              "points": 36,
-              "goalDifference": 27
-            },
-            {
-              "position": 7,
-              "team": "INTERMEZZO",
-              "played": 27,
-              "won": 14,
-              "drawn": 2,
-              "lost": 11,
-              "goalsFor": 64,
-              "goalsAgainst": 36,
-              "points": 29,
+              "goalsFor": 55,
+              "goalsAgainst": 27,
+              "points": 38,
               "goalDifference": 28
             },
             {
-              "position": 8,
+              "position": 7,
               "team": "DEP.ORIENTAL",
-              "played": 27,
-              "won": 13,
+              "played": 28,
+              "won": 14,
               "drawn": 5,
               "lost": 9,
-              "goalsFor": 52,
+              "goalsFor": 53,
               "goalsAgainst": 33,
+              "points": 31,
+              "goalDifference": 20
+            },
+            {
+              "position": 8,
+              "team": "INTERMEZZO",
+              "played": 28,
+              "won": 14,
+              "drawn": 2,
+              "lost": 12,
+              "goalsFor": 65,
+              "goalsAgainst": 38,
               "points": 29,
-              "goalDifference": 19
+              "goalDifference": 27
             },
             {
               "position": 9,
               "team": "SUR2000",
-              "played": 27,
+              "played": 28,
               "won": 11,
               "drawn": 4,
-              "lost": 12,
+              "lost": 13,
               "goalsFor": 54,
-              "goalsAgainst": 40,
+              "goalsAgainst": 41,
               "points": 26,
-              "goalDifference": 14
+              "goalDifference": 13
             },
             {
               "position": 10,
@@ -24526,63 +24701,63 @@
             },
             {
               "position": 11,
-              "team": "AEBU",
-              "played": 26,
+              "team": "DRYCO",
+              "played": 28,
               "won": 6,
-              "drawn": 4,
-              "lost": 16,
-              "goalsFor": 38,
-              "goalsAgainst": 81,
-              "points": 16,
-              "goalDifference": -43
+              "drawn": 5,
+              "lost": 17,
+              "goalsFor": 36,
+              "goalsAgainst": 88,
+              "points": 17,
+              "goalDifference": -52
             },
             {
               "position": 12,
-              "team": "DRYCO",
+              "team": "AEBU",
               "played": 27,
-              "won": 5,
-              "drawn": 5,
+              "won": 6,
+              "drawn": 4,
               "lost": 17,
-              "goalsFor": 34,
-              "goalsAgainst": 87,
-              "points": 15,
-              "goalDifference": -53
+              "goalsFor": 38,
+              "goalsAgainst": 83,
+              "points": 16,
+              "goalDifference": -45
             },
             {
               "position": 13,
               "team": "NUEVA PALMIRA",
-              "played": 27,
+              "played": 28,
               "won": 6,
               "drawn": 0,
-              "lost": 21,
-              "goalsFor": 25,
-              "goalsAgainst": 87,
+              "lost": 22,
+              "goalsFor": 27,
+              "goalsAgainst": 91,
               "points": 12,
-              "goalDifference": -62
+              "goalDifference": -64
             },
             {
               "position": 14,
               "team": "NUEVO AMERICA",
-              "played": 26,
-              "won": 3,
+              "played": 27,
+              "won": 4,
               "drawn": 1,
               "lost": 22,
-              "goalsFor": 11,
-              "goalsAgainst": 86,
-              "points": 7,
-              "goalDifference": -75
+              "goalsFor": 15,
+              "goalsAgainst": 88,
+              "points": 9,
+              "goalDifference": -73
             },
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 0,
-              "lost": 27,
-              "goalsFor": 6,
-              "goalsAgainst": 173,
+              "lost": 28,
+              "goalsFor": 7,
+              "goalsAgainst": 175,
               "points": 0,
-              "goalDifference": -167
+              "goalDifference": -168
             }
           ],
           "results": [
@@ -25999,39 +26174,60 @@
               "away": "DEP.ORIENTAL",
               "homeGoals": 2,
               "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "AEBU",
+              "away": "URUGUAY BUCEO",
+              "homeGoals": 0,
+              "awayGoals": 2
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 4,
+              "awayGoals": 3
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 1,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 2,
+              "awayGoals": 4
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 2,
+              "awayGoals": 1
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "AEBU",
-              "away": "URUGUAY BUCEO"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             }
           ]
@@ -26967,27 +27163,27 @@
           "standings": [
             {
               "position": 1,
-              "team": "STOCKOLMO",
-              "played": 13,
-              "won": 12,
-              "drawn": 0,
+              "team": "EXPLORADORES",
+              "played": 14,
+              "won": 11,
+              "drawn": 2,
               "lost": 1,
-              "goalsFor": 33,
-              "goalsAgainst": 6,
+              "goalsFor": 48,
+              "goalsAgainst": 7,
               "points": 24,
-              "goalDifference": 27
+              "goalDifference": 41
             },
             {
               "position": 2,
-              "team": "EXPLORADORES",
-              "played": 13,
-              "won": 10,
-              "drawn": 2,
-              "lost": 1,
-              "goalsFor": 42,
+              "team": "STOCKOLMO",
+              "played": 14,
+              "won": 12,
+              "drawn": 0,
+              "lost": 2,
+              "goalsFor": 33,
               "goalsAgainst": 7,
-              "points": 22,
-              "goalDifference": 35
+              "points": 24,
+              "goalDifference": 26
             },
             {
               "position": 3,
@@ -27004,62 +27200,62 @@
             {
               "position": 4,
               "team": "NUEVA PALMIRA",
-              "played": 13,
-              "won": 7,
+              "played": 14,
+              "won": 8,
               "drawn": 1,
               "lost": 5,
-              "goalsFor": 32,
-              "goalsAgainst": 21,
-              "points": 15,
-              "goalDifference": 11
-            },
-            {
-              "position": 5,
-              "team": "TERREMOTO",
-              "played": 13,
-              "won": 7,
-              "drawn": 1,
-              "lost": 5,
-              "goalsFor": 21,
-              "goalsAgainst": 20,
-              "points": 15,
-              "goalDifference": 1
-            },
-            {
-              "position": 6,
-              "team": "INTERMEZZO",
-              "played": 13,
-              "won": 7,
-              "drawn": 0,
-              "lost": 6,
-              "goalsFor": 32,
-              "goalsAgainst": 19,
-              "points": 14,
+              "goalsFor": 35,
+              "goalsAgainst": 22,
+              "points": 17,
               "goalDifference": 13
             },
             {
-              "position": 7,
+              "position": 5,
+              "team": "INTERMEZZO",
+              "played": 14,
+              "won": 8,
+              "drawn": 0,
+              "lost": 6,
+              "goalsFor": 35,
+              "goalsAgainst": 19,
+              "points": 16,
+              "goalDifference": 16
+            },
+            {
+              "position": 6,
               "team": "DEP.ORIENTAL",
-              "played": 13,
-              "won": 5,
+              "played": 14,
+              "won": 6,
               "drawn": 4,
               "lost": 4,
-              "goalsFor": 27,
-              "goalsAgainst": 18,
-              "points": 14,
-              "goalDifference": 9
+              "goalsFor": 31,
+              "goalsAgainst": 19,
+              "points": 16,
+              "goalDifference": 12
+            },
+            {
+              "position": 7,
+              "team": "TERREMOTO",
+              "played": 14,
+              "won": 7,
+              "drawn": 1,
+              "lost": 6,
+              "goalsFor": 21,
+              "goalsAgainst": 26,
+              "points": 15,
+              "goalDifference": -5
             },
             {
               "position": 8,
               "team": "R.DEL REDUCTO",
-              "played": 13,
+              "played": 14,
               "won": 5,
               "drawn": 4,
-              "lost": 4,
+              "lost": 5,
               "goalsFor": 18,
-              "goalsAgainst": 17,
+              "goalsAgainst": 20,
               "points": 14,
-              "goalDifference": 1
+              "goalDifference": -2
             },
             {
               "position": 9,
@@ -27088,62 +27284,62 @@
             {
               "position": 11,
               "team": "NUEVO AMERICA",
-              "played": 12,
+              "played": 13,
               "won": 5,
               "drawn": 2,
-              "lost": 5,
-              "goalsFor": 17,
-              "goalsAgainst": 16,
+              "lost": 6,
+              "goalsFor": 18,
+              "goalsAgainst": 19,
               "points": 12,
-              "goalDifference": 1
+              "goalDifference": -1
             },
             {
               "position": 12,
               "team": "DRYCO",
-              "played": 13,
-              "won": 3,
+              "played": 14,
+              "won": 4,
               "drawn": 2,
               "lost": 8,
-              "goalsFor": 13,
-              "goalsAgainst": 22,
-              "points": 8,
-              "goalDifference": -9
+              "goalsFor": 22,
+              "goalsAgainst": 23,
+              "points": 10,
+              "goalDifference": -1
             },
             {
               "position": 13,
               "team": "ALAS ROJAS",
-              "played": 13,
-              "won": 3,
+              "played": 14,
+              "won": 4,
               "drawn": 1,
               "lost": 9,
-              "goalsFor": 16,
+              "goalsFor": 17,
               "goalsAgainst": 25,
-              "points": 7,
-              "goalDifference": -9
+              "points": 9,
+              "goalDifference": -8
             },
             {
               "position": 14,
               "team": "SUR2000",
-              "played": 13,
+              "played": 14,
               "won": 2,
               "drawn": 1,
-              "lost": 10,
-              "goalsFor": 13,
-              "goalsAgainst": 30,
+              "lost": 11,
+              "goalsFor": 14,
+              "goalsAgainst": 34,
               "points": 5,
-              "goalDifference": -17
+              "goalDifference": -20
             },
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 0,
-              "lost": 13,
-              "goalsFor": 3,
-              "goalsAgainst": 70,
+              "lost": 14,
+              "goalsFor": 4,
+              "goalsAgainst": 79,
               "points": 0,
-              "goalDifference": -67
+              "goalDifference": -75
             }
           ],
           "results": [
@@ -27828,39 +28024,57 @@
             },
             {
               "round": "15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 9
+            },
+            {
+              "round": "15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 4,
+              "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
               "home": "AEBU",
               "away": "URUGUAY BUCEO",
               "homeGoals": 0,
               "awayGoals": 4
+            },
+            {
+              "round": "15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 0,
+              "awayGoals": 6
+            },
+            {
+              "round": "15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 3,
+              "awayGoals": 1
+            },
+            {
+              "round": "15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 0,
+              "awayGoals": 3
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             }
           ]
@@ -27870,62 +28084,62 @@
             {
               "position": 1,
               "team": "EXPLORADORES",
-              "played": 27,
-              "won": 21,
+              "played": 28,
+              "won": 22,
               "drawn": 2,
               "lost": 4,
-              "goalsFor": 82,
+              "goalsFor": 88,
               "goalsAgainst": 21,
-              "points": 44,
-              "goalDifference": 61
+              "points": 46,
+              "goalDifference": 67
             },
             {
               "position": 2,
               "team": "STOCKOLMO",
-              "played": 27,
+              "played": 28,
               "won": 21,
               "drawn": 2,
-              "lost": 4,
+              "lost": 5,
               "goalsFor": 59,
-              "goalsAgainst": 12,
+              "goalsAgainst": 13,
               "points": 44,
-              "goalDifference": 47
+              "goalDifference": 46
             },
             {
               "position": 3,
               "team": "DEP.ORIENTAL",
-              "played": 27,
-              "won": 14,
+              "played": 28,
+              "won": 15,
               "drawn": 6,
               "lost": 7,
-              "goalsFor": 58,
-              "goalsAgainst": 37,
-              "points": 34,
-              "goalDifference": 21
+              "goalsFor": 62,
+              "goalsAgainst": 38,
+              "points": 36,
+              "goalDifference": 24
             },
             {
               "position": 4,
               "team": "NUEVA PALMIRA",
-              "played": 27,
-              "won": 15,
+              "played": 28,
+              "won": 16,
               "drawn": 3,
               "lost": 9,
-              "goalsFor": 70,
-              "goalsAgainst": 39,
-              "points": 33,
-              "goalDifference": 31
+              "goalsFor": 73,
+              "goalsAgainst": 40,
+              "points": 35,
+              "goalDifference": 33
             },
             {
               "position": 5,
               "team": "INTERMEZZO",
-              "played": 27,
-              "won": 16,
+              "played": 28,
+              "won": 17,
               "drawn": 2,
               "lost": 9,
-              "goalsFor": 64,
+              "goalsFor": 67,
               "goalsAgainst": 36,
-              "points": 33,
-              "goalDifference": 28
+              "points": 35,
+              "goalDifference": 31
             },
             {
               "position": 6,
@@ -27942,17 +28156,29 @@
             {
               "position": 7,
               "team": "TERREMOTO",
-              "played": 27,
+              "played": 28,
               "won": 10,
               "drawn": 9,
-              "lost": 8,
+              "lost": 9,
               "goalsFor": 50,
-              "goalsAgainst": 36,
+              "goalsAgainst": 42,
               "points": 29,
-              "goalDifference": 14
+              "goalDifference": 8
             },
             {
               "position": 8,
+              "team": "DRYCO",
+              "played": 28,
+              "won": 11,
+              "drawn": 6,
+              "lost": 11,
+              "goalsFor": 45,
+              "goalsAgainst": 37,
+              "points": 28,
+              "goalDifference": 8
+            },
+            {
+              "position": 9,
               "team": "URUGUAY BUCEO",
               "played": 28,
               "won": 13,
@@ -27964,40 +28190,28 @@
               "goalDifference": 14
             },
             {
-              "position": 9,
+              "position": 10,
               "team": "R.DEL REDUCTO",
-              "played": 27,
+              "played": 28,
               "won": 10,
               "drawn": 7,
-              "lost": 10,
-              "goalsFor": 39,
-              "goalsAgainst": 32,
-              "points": 26,
-              "goalDifference": 7
-            },
-            {
-              "position": 10,
-              "team": "DRYCO",
-              "played": 27,
-              "won": 10,
-              "drawn": 6,
               "lost": 11,
-              "goalsFor": 36,
-              "goalsAgainst": 36,
+              "goalsFor": 39,
+              "goalsAgainst": 35,
               "points": 26,
-              "goalDifference": 0
+              "goalDifference": 4
             },
             {
               "position": 11,
               "team": "ALAS ROJAS",
-              "played": 27,
-              "won": 10,
+              "played": 28,
+              "won": 11,
               "drawn": 3,
               "lost": 14,
-              "goalsFor": 45,
+              "goalsFor": 46,
               "goalsAgainst": 40,
-              "points": 23,
-              "goalDifference": 5
+              "points": 25,
+              "goalDifference": 6
             },
             {
               "position": 12,
@@ -28014,38 +28228,38 @@
             {
               "position": 13,
               "team": "NUEVO AMERICA",
-              "played": 26,
+              "played": 27,
               "won": 8,
               "drawn": 5,
-              "lost": 13,
-              "goalsFor": 38,
-              "goalsAgainst": 51,
+              "lost": 14,
+              "goalsFor": 39,
+              "goalsAgainst": 54,
               "points": 21,
-              "goalDifference": -13
+              "goalDifference": -15
             },
             {
               "position": 14,
               "team": "SUR2000",
-              "played": 27,
+              "played": 28,
               "won": 4,
               "drawn": 3,
-              "lost": 20,
-              "goalsFor": 20,
-              "goalsAgainst": 63,
+              "lost": 21,
+              "goalsFor": 21,
+              "goalsAgainst": 67,
               "points": 11,
-              "goalDifference": -43
+              "goalDifference": -46
             },
             {
               "position": 15,
               "team": "NVO. AMANECER",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 0,
-              "lost": 27,
-              "goalsFor": 4,
-              "goalsAgainst": 165,
+              "lost": 28,
+              "goalsFor": 5,
+              "goalsAgainst": 174,
               "points": 0,
-              "goalDifference": -161
+              "goalDifference": -169
             }
           ],
           "results": [
@@ -29465,39 +29679,57 @@
             },
             {
               "round": "Clausura · 15ª fecha",
+              "home": "NVO. AMANECER",
+              "away": "DRYCO",
+              "homeGoals": 1,
+              "awayGoals": 9
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "DEP.ORIENTAL",
+              "away": "SUR2000",
+              "homeGoals": 4,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
               "home": "AEBU",
               "away": "URUGUAY BUCEO",
               "homeGoals": 0,
               "awayGoals": 4
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "ALAS ROJAS",
+              "away": "STOCKOLMO",
+              "homeGoals": 1,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "TERREMOTO",
+              "away": "EXPLORADORES",
+              "homeGoals": 0,
+              "awayGoals": 6
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "NUEVA PALMIRA",
+              "away": "NUEVO AMERICA",
+              "homeGoals": 3,
+              "awayGoals": 1
+            },
+            {
+              "round": "Clausura · 15ª fecha",
+              "home": "R.DEL REDUCTO",
+              "away": "INTERMEZZO",
+              "homeGoals": 0,
+              "awayGoals": 3
             }
           ],
           "nextGames": [
             {
               "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
-            {
-              "home": "ALAS ROJAS",
-              "away": "STOCKOLMO"
-            },
-            {
-              "home": "DEP.ORIENTAL",
-              "away": "SUR2000"
-            },
-            {
-              "home": "DRYCO",
-              "away": "NVO. AMANECER"
-            },
-            {
-              "home": "EXPLORADORES",
-              "away": "TERREMOTO"
-            },
-            {
-              "home": "INTERMEZZO",
-              "away": "R.DEL REDUCTO"
-            },
-            {
-              "home": "NUEVA PALMIRA",
               "away": "NUEVO AMERICA"
             }
           ]
