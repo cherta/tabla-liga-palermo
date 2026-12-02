@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-01T11:00:17.561Z",
+  "updatedAt": "2026-12-02T11:00:17.615Z",
   "division": "Serie B",
   "source": {
     "pageUrl": "https://www.ligapalermo.org/serie-b-2026/",
@@ -343,14 +343,14 @@
       {
         "position": 12,
         "team": "AEBU",
-        "played": 102,
-        "won": 39,
+        "played": 106,
+        "won": 42,
         "drawn": 9,
-        "lost": 54,
-        "goalsFor": 127,
-        "goalsAgainst": 193,
-        "points": 86,
-        "goalDifference": -66
+        "lost": 55,
+        "goalsFor": 144,
+        "goalsAgainst": 198,
+        "points": 92,
+        "goalDifference": -54
       },
       {
         "position": 13,
@@ -367,14 +367,14 @@
       {
         "position": 14,
         "team": "NUEVO AMERICA",
-        "played": 98,
-        "won": 13,
+        "played": 102,
+        "won": 14,
         "drawn": 8,
-        "lost": 77,
-        "goalsFor": 62,
-        "goalsAgainst": 316,
-        "points": 34,
-        "goalDifference": -254
+        "lost": 80,
+        "goalsFor": 67,
+        "goalsAgainst": 333,
+        "points": 36,
+        "goalDifference": -266
       },
       {
         "position": 15,
@@ -525,14 +525,14 @@
       {
         "position": 12,
         "team": "AEBU",
-        "played": 208,
-        "won": 71,
+        "played": 212,
+        "won": 74,
         "drawn": 23,
-        "lost": 114,
-        "goalsFor": 287,
-        "goalsAgainst": 426,
-        "points": 164,
-        "goalDifference": -139
+        "lost": 115,
+        "goalsFor": 304,
+        "goalsAgainst": 431,
+        "points": 170,
+        "goalDifference": -127
       },
       {
         "position": 13,
@@ -549,14 +549,14 @@
       {
         "position": 14,
         "team": "NUEVO AMERICA",
-        "played": 204,
-        "won": 24,
+        "played": 208,
+        "won": 25,
         "drawn": 16,
-        "lost": 164,
-        "goalsFor": 133,
-        "goalsAgainst": 651,
-        "points": 64,
-        "goalDifference": -518
+        "lost": 167,
+        "goalsFor": 138,
+        "goalsAgainst": 668,
+        "points": 66,
+        "goalDifference": -530
       },
       {
         "position": 15,
@@ -8636,6 +8636,18 @@
             },
             {
               "position": 5,
+              "team": "AEBU",
+              "played": 14,
+              "won": 8,
+              "drawn": 3,
+              "lost": 3,
+              "goalsFor": 34,
+              "goalsAgainst": 13,
+              "points": 18,
+              "goalDifference": 21
+            },
+            {
+              "position": 6,
               "team": "EXPLORADORES",
               "played": 14,
               "won": 8,
@@ -8647,7 +8659,7 @@
               "goalDifference": 36
             },
             {
-              "position": 6,
+              "position": 7,
               "team": "EST. DE LA UNION",
               "played": 14,
               "won": 8,
@@ -8657,18 +8669,6 @@
               "goalsAgainst": 17,
               "points": 17,
               "goalDifference": 8
-            },
-            {
-              "position": 7,
-              "team": "AEBU",
-              "played": 13,
-              "won": 7,
-              "drawn": 3,
-              "lost": 3,
-              "goalsFor": 26,
-              "goalsAgainst": 13,
-              "points": 16,
-              "goalDifference": 13
             },
             {
               "position": 8,
@@ -8745,14 +8745,14 @@
             {
               "position": 14,
               "team": "NUEVO AMERICA",
-              "played": 13,
+              "played": 14,
               "won": 1,
               "drawn": 2,
-              "lost": 10,
+              "lost": 11,
               "goalsFor": 6,
-              "goalsAgainst": 55,
+              "goalsAgainst": 63,
               "points": 4,
-              "goalDifference": -49
+              "goalDifference": -57
             },
             {
               "position": 15,
@@ -9791,6 +9791,13 @@
             },
             {
               "round": "14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 0,
+              "awayGoals": 8
+            },
+            {
+              "round": "14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
@@ -9859,12 +9866,7 @@
               "awayGoals": 6
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         },
         "anual": {
           "standings": [
@@ -9943,14 +9945,14 @@
             {
               "position": 7,
               "team": "AEBU",
-              "played": 27,
-              "won": 14,
+              "played": 28,
+              "won": 15,
               "drawn": 5,
               "lost": 8,
-              "goalsFor": 55,
+              "goalsFor": 63,
               "goalsAgainst": 35,
-              "points": 32,
-              "goalDifference": 20
+              "points": 34,
+              "goalDifference": 28
             },
             {
               "position": 8,
@@ -10027,14 +10029,14 @@
             {
               "position": 14,
               "team": "NUEVO AMERICA",
-              "played": 26,
+              "played": 27,
               "won": 2,
               "drawn": 2,
-              "lost": 22,
+              "lost": 23,
               "goalsFor": 9,
-              "goalsAgainst": 103,
+              "goalsAgainst": 111,
               "points": 6,
-              "goalDifference": -94
+              "goalDifference": -102
             },
             {
               "position": 15,
@@ -12155,6 +12157,13 @@
             },
             {
               "round": "Clausura · 14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 0,
+              "awayGoals": 8
+            },
+            {
+              "round": "Clausura · 14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
@@ -12223,12 +12232,7 @@
               "awayGoals": 6
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         }
       }
     },
@@ -13221,6 +13225,18 @@
             },
             {
               "position": 6,
+              "team": "AEBU",
+              "played": 14,
+              "won": 9,
+              "drawn": 1,
+              "lost": 4,
+              "goalsFor": 24,
+              "goalsAgainst": 11,
+              "points": 19,
+              "goalDifference": 13
+            },
+            {
+              "position": 7,
               "team": "DRYCO",
               "played": 14,
               "won": 8,
@@ -13230,18 +13246,6 @@
               "goalsAgainst": 23,
               "points": 17,
               "goalDifference": 15
-            },
-            {
-              "position": 7,
-              "team": "AEBU",
-              "played": 13,
-              "won": 8,
-              "drawn": 1,
-              "lost": 4,
-              "goalsFor": 20,
-              "goalsAgainst": 11,
-              "points": 17,
-              "goalDifference": 9
             },
             {
               "position": 8,
@@ -13318,14 +13322,14 @@
             {
               "position": 14,
               "team": "NUEVO AMERICA",
-              "played": 13,
+              "played": 14,
               "won": 1,
               "drawn": 1,
-              "lost": 11,
+              "lost": 12,
               "goalsFor": 5,
-              "goalsAgainst": 68,
+              "goalsAgainst": 72,
               "points": 3,
-              "goalDifference": -63
+              "goalDifference": -67
             },
             {
               "position": 15,
@@ -14015,6 +14019,13 @@
             },
             {
               "round": "14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 0,
+              "awayGoals": 4
+            },
+            {
+              "round": "14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 1,
@@ -14070,12 +14081,7 @@
               "awayGoals": 0
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         },
         "anual": {
           "standings": [
@@ -14154,14 +14160,14 @@
             {
               "position": 7,
               "team": "AEBU",
-              "played": 27,
-              "won": 14,
+              "played": 28,
+              "won": 15,
               "drawn": 5,
               "lost": 8,
-              "goalsFor": 42,
+              "goalsFor": 46,
               "goalsAgainst": 30,
-              "points": 33,
-              "goalDifference": 12
+              "points": 35,
+              "goalDifference": 16
             },
             {
               "position": 8,
@@ -14238,14 +14244,14 @@
             {
               "position": 14,
               "team": "NUEVO AMERICA",
-              "played": 27,
+              "played": 28,
               "won": 1,
               "drawn": 2,
-              "lost": 24,
+              "lost": 25,
               "goalsFor": 7,
-              "goalsAgainst": 137,
+              "goalsAgainst": 141,
               "points": 4,
-              "goalDifference": -130
+              "goalDifference": -134
             },
             {
               "position": 15,
@@ -15670,6 +15676,13 @@
             },
             {
               "round": "Clausura · 14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 0,
+              "awayGoals": 4
+            },
+            {
+              "round": "Clausura · 14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 1,
@@ -15725,12 +15738,7 @@
               "awayGoals": 0
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         }
       }
     },
@@ -16771,18 +16779,30 @@
             },
             {
               "position": 10,
-              "team": "AEBU",
-              "played": 13,
+              "team": "NUEVO AMERICA",
+              "played": 14,
               "won": 5,
               "drawn": 1,
-              "lost": 7,
-              "goalsFor": 16,
-              "goalsAgainst": 21,
+              "lost": 8,
+              "goalsFor": 26,
+              "goalsAgainst": 30,
               "points": 11,
-              "goalDifference": -5
+              "goalDifference": -4
             },
             {
               "position": 11,
+              "team": "AEBU",
+              "played": 14,
+              "won": 5,
+              "drawn": 1,
+              "lost": 8,
+              "goalsFor": 16,
+              "goalsAgainst": 25,
+              "points": 11,
+              "goalDifference": -9
+            },
+            {
+              "position": 12,
               "team": "EST. DE LA UNION",
               "played": 14,
               "won": 4,
@@ -16794,7 +16814,7 @@
               "goalDifference": -5
             },
             {
-              "position": 12,
+              "position": 13,
               "team": "SUR2000",
               "played": 14,
               "won": 2,
@@ -16804,18 +16824,6 @@
               "goalsAgainst": 22,
               "points": 9,
               "goalDifference": -6
-            },
-            {
-              "position": 13,
-              "team": "NUEVO AMERICA",
-              "played": 13,
-              "won": 4,
-              "drawn": 1,
-              "lost": 8,
-              "goalsFor": 22,
-              "goalsAgainst": 30,
-              "points": 9,
-              "goalDifference": -8
             },
             {
               "position": 14,
@@ -17517,6 +17525,13 @@
             },
             {
               "round": "14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 4,
+              "awayGoals": 0
+            },
+            {
+              "round": "14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 1,
@@ -17572,12 +17587,7 @@
               "awayGoals": 0
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         },
         "anual": {
           "standings": [
@@ -17703,6 +17713,18 @@
             },
             {
               "position": 11,
+              "team": "NUEVO AMERICA",
+              "played": 28,
+              "won": 10,
+              "drawn": 4,
+              "lost": 14,
+              "goalsFor": 59,
+              "goalsAgainst": 60,
+              "points": 24,
+              "goalDifference": -1
+            },
+            {
+              "position": 12,
               "team": "EST. DE LA UNION",
               "played": 28,
               "won": 8,
@@ -17714,28 +17736,16 @@
               "goalDifference": 0
             },
             {
-              "position": 12,
-              "team": "NUEVO AMERICA",
-              "played": 27,
-              "won": 9,
-              "drawn": 4,
-              "lost": 14,
-              "goalsFor": 55,
-              "goalsAgainst": 60,
-              "points": 22,
-              "goalDifference": -5
-            },
-            {
               "position": 13,
               "team": "AEBU",
-              "played": 27,
+              "played": 28,
               "won": 7,
               "drawn": 2,
-              "lost": 18,
+              "lost": 19,
               "goalsFor": 36,
-              "goalsAgainst": 64,
+              "goalsAgainst": 68,
               "points": 16,
-              "goalDifference": -28
+              "goalDifference": -32
             },
             {
               "position": 14,
@@ -19172,6 +19182,13 @@
             },
             {
               "round": "Clausura · 14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 4,
+              "awayGoals": 0
+            },
+            {
+              "round": "Clausura · 14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 1,
@@ -19227,12 +19244,7 @@
               "awayGoals": 0
             }
           ],
-          "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            }
-          ]
+          "nextGames": []
         }
       }
     },
@@ -20226,14 +20238,14 @@
             {
               "position": 6,
               "team": "AEBU",
-              "played": 13,
-              "won": 8,
+              "played": 14,
+              "won": 9,
               "drawn": 1,
               "lost": 4,
-              "goalsFor": 23,
-              "goalsAgainst": 11,
-              "points": 17,
-              "goalDifference": 12
+              "goalsFor": 28,
+              "goalsAgainst": 12,
+              "points": 19,
+              "goalDifference": 16
             },
             {
               "position": 7,
@@ -20334,14 +20346,14 @@
             {
               "position": 15,
               "team": "NUEVO AMERICA",
-              "played": 13,
+              "played": 14,
               "won": 0,
               "drawn": 2,
-              "lost": 11,
-              "goalsFor": 3,
-              "goalsAgainst": 44,
+              "lost": 12,
+              "goalsFor": 4,
+              "goalsAgainst": 49,
               "points": 2,
-              "goalDifference": -41
+              "goalDifference": -45
             }
           ],
           "results": [
@@ -21012,6 +21024,13 @@
             },
             {
               "round": "14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 1,
+              "awayGoals": 5
+            },
+            {
+              "round": "14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
@@ -21068,10 +21087,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
             {
               "home": "NVO. AMANECER",
               "away": "R.DEL REDUCTO"
@@ -21130,6 +21145,18 @@
             },
             {
               "position": 5,
+              "team": "AEBU",
+              "played": 28,
+              "won": 16,
+              "drawn": 4,
+              "lost": 8,
+              "goalsFor": 59,
+              "goalsAgainst": 31,
+              "points": 36,
+              "goalDifference": 28
+            },
+            {
+              "position": 6,
               "team": "INTERMEZZO",
               "played": 28,
               "won": 16,
@@ -21139,18 +21166,6 @@
               "goalsAgainst": 40,
               "points": 35,
               "goalDifference": 26
-            },
-            {
-              "position": 6,
-              "team": "AEBU",
-              "played": 27,
-              "won": 15,
-              "drawn": 4,
-              "lost": 8,
-              "goalsFor": 54,
-              "goalsAgainst": 30,
-              "points": 34,
-              "goalDifference": 24
             },
             {
               "position": 7,
@@ -21251,14 +21266,14 @@
             {
               "position": 15,
               "team": "NUEVO AMERICA",
-              "played": 27,
+              "played": 28,
               "won": 0,
               "drawn": 2,
-              "lost": 25,
-              "goalsFor": 8,
-              "goalsAgainst": 115,
+              "lost": 26,
+              "goalsFor": 9,
+              "goalsAgainst": 120,
               "points": 2,
-              "goalDifference": -107
+              "goalDifference": -111
             }
           ],
           "results": [
@@ -22664,6 +22679,13 @@
             },
             {
               "round": "Clausura · 14ª fecha",
+              "home": "NUEVO AMERICA",
+              "away": "AEBU",
+              "homeGoals": 1,
+              "awayGoals": 5
+            },
+            {
+              "round": "Clausura · 14ª fecha",
               "home": "INTERMEZZO",
               "away": "DEP.ORIENTAL",
               "homeGoals": 0,
@@ -22720,10 +22742,6 @@
             }
           ],
           "nextGames": [
-            {
-              "home": "AEBU",
-              "away": "NUEVO AMERICA"
-            },
             {
               "home": "NVO. AMANECER",
               "away": "R.DEL REDUCTO"
